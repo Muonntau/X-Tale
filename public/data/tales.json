@@ -1,0 +1,4166 @@
+{
+  "generated_at": "2026-11-28T11:18:18Z",
+  "source": "x.get_trends_by_woeid + x.search_posts_all (relevancy, quoted trend, -is:retweet)",
+  "regions": {
+    "worldwide": {
+      "woeid": 1,
+      "name": "Worldwide",
+      "country_code": "WW",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#ベストアーティスト2026",
+          "tweet_count": 296443,
+          "url": "https://x.com/search?q=%23%E3%83%99%E3%82%B9%E3%83%88%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%882026",
+          "samples": [
+            {
+              "id": "2122228037467148708",
+              "text": "日本テレビ｜ランキング\nhttps://t.co/Tqc7JcOICz\n\n◆ 2026年11月15日のアクセスランキング\n\n【番組ランキング】\n2位「XXXX占拠」\n\n【記事ランキング】\n1位「XXXX占拠」\n2位「XXXX占拠」\n3位「ベストアーティスト2026」\n\n武蔵と総合司会でほぼ日テレ占拠✨\n\n#櫻井翔\n#XXXX占拠 #ベストアーティスト2026 https://t.co/cCmge…",
+              "url": "https://x.com/hps_mlimm/status/2122228037467148708",
+              "lang": null,
+              "like_count": 159
+            },
+            {
+              "id": "2122476281006838225",
+              "text": "ベストアーティスト2026 https://t.co/ru7LOJdUQ0 #ベストアーティスト2026 ＃櫻井翔\n改めて　こちらで風を送ろうと思います！\ncoming soonにちょっとだけ期待^ ^翔さんが参加する企画がありますように！",
+              "url": "https://x.com/eoprF5G3ZnzWrzr/status/2122476281006838225",
+              "lang": null,
+              "like_count": 94
+            }
+          ]
+        },
+        {
+          "name": "#なにわ7とジュニア28で世界中に花束を",
+          "tweet_count": 9113,
+          "url": "https://x.com/search?q=%23%E3%81%AA%E3%81%AB%E3%82%8F7%E3%81%A8%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A228%E3%81%A7%E4%B8%96%E7%95%8C%E4%B8%AD%E3%81%AB%E8%8A%B1%E6%9D%9F%E3%82%92"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "#スパリクWフォローRPCP",
+          "tweet_count": 5367,
+          "url": "https://x.com/search?q=%23%E3%82%B9%E3%83%91%E3%83%AA%E3%82%AFW%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BCRPCP"
+        },
+        {
+          "name": "JEOLEE OR NO ONE",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=JEOLEE%20OR%20NO%20ONE"
+        },
+        {
+          "name": "イシツブテ",
+          "tweet_count": 2220,
+          "url": "https://x.com/search?q=%E3%82%A4%E3%82%B7%E3%83%84%E3%83%96%E3%83%86"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "#蓮ノ空LLD石川Day1",
+          "tweet_count": 21537,
+          "url": "https://x.com/search?q=%23%E8%93%AE%E3%83%8E%E7%A9%BALLD%E7%9F%B3%E5%B7%9DDay1"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "EARLY X MAS WITH TEETEEPOR",
+          "tweet_count": 79170,
+          "url": "https://x.com/search?q=EARLY%20X%20MAS%20WITH%20TEETEEPOR"
+        },
+        {
+          "name": "KNP WITH REGALOS",
+          "tweet_count": 14680,
+          "url": "https://x.com/search?q=KNP%20WITH%20REGALOS"
+        },
+        {
+          "name": "LINGORM BORN TO FLY FANCON",
+          "tweet_count": 285163,
+          "url": "https://x.com/search?q=LINGORM%20BORN%20TO%20FLY%20FANCON"
+        },
+        {
+          "name": "DEWTEE RENJIN CHEERS",
+          "tweet_count": 258439,
+          "url": "https://x.com/search?q=DEWTEE%20RENJIN%20CHEERS"
+        },
+        {
+          "name": "HAPPY NOZ HAPPY BINT",
+          "tweet_count": 60525,
+          "url": "https://x.com/search?q=HAPPY%20NOZ%20HAPPY%20BINT"
+        },
+        {
+          "name": "TLE THE STORY OF PRETEND",
+          "tweet_count": 2650,
+          "url": "https://x.com/search?q=TLE%20THE%20STORY%20OF%20PRETEND"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "SKYNANI SMYLENEONA FAMTASTIC",
+          "tweet_count": 250548,
+          "url": "https://x.com/search?q=SKYNANI%20SMYLENEONA%20FAMTASTIC"
+        },
+        {
+          "name": "CL DESTINY GRAND OPENING",
+          "tweet_count": 51339,
+          "url": "https://x.com/search?q=CL%20DESTINY%20GRAND%20OPENING"
+        },
+        {
+          "name": "GO GO JOSSGAWIN GUINZLY",
+          "tweet_count": 182379,
+          "url": "https://x.com/search?q=GO%20GO%20JOSSGAWIN%20GUINZLY"
+        }
+      ]
+    },
+    "us": {
+      "woeid": 23424977,
+      "name": "United States",
+      "country_code": "US",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Luka",
+          "tweet_count": 82611,
+          "url": "https://x.com/search?q=Luka",
+          "samples": [
+            {
+              "id": "2124917281146941904",
+              "text": "luka♡         luka♡         luka♡       luka♡\n\n          luka♡          luka♡         luka♡\n\nluka♡         luka♡         luka♡       luka♡\n\n          luka♡          luka♡         luka♡\n\nluka♡…",
+              "url": "https://x.com/lukamufin/status/2124917281146941904",
+              "lang": null,
+              "like_count": 1618
+            },
+            {
+              "id": "2125681527304691731",
+              "text": "@icalssaja @adityabgss @Nrthrnwl20 luka menalo \nluka menalo \nluka menalo \nrunning down the wing, hear persib sing \nluka menalo \n\nnada na siga kieu alus om https://t.co/6oFwvqZ0FD",
+              "url": "https://x.com/ilhmkrnwnn/status/2125681527304691731",
+              "lang": null,
+              "like_count": 342
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Good Saturday",
+          "tweet_count": 25078,
+          "url": "https://x.com/search?q=Good%20Saturday"
+        },
+        {
+          "name": "Lakers",
+          "tweet_count": 43145,
+          "url": "https://x.com/search?q=Lakers"
+        },
+        {
+          "name": "Spurs",
+          "tweet_count": 45840,
+          "url": "https://x.com/search?q=Spurs"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "Mark Pope",
+          "tweet_count": 5193,
+          "url": "https://x.com/search?q=Mark%20Pope"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "Tupac",
+          "tweet_count": 42759,
+          "url": "https://x.com/search?q=Tupac"
+        },
+        {
+          "name": "#LingOrm1stFanconInMacao",
+          "tweet_count": 266907,
+          "url": "https://x.com/search?q=%23LingOrm1stFanconInMacao"
+        },
+        {
+          "name": "LINGORM BORN TO FLY FANCON",
+          "tweet_count": 285163,
+          "url": "https://x.com/search?q=LINGORM%20BORN%20TO%20FLY%20FANCON"
+        },
+        {
+          "name": "Kessler",
+          "tweet_count": 6190,
+          "url": "https://x.com/search?q=Kessler"
+        },
+        {
+          "name": "#เพิร์ธแซนต้า",
+          "tweet_count": 108776,
+          "url": "https://x.com/search?q=%23%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%98%E0%B9%81%E0%B8%8B%E0%B8%99%E0%B8%95%E0%B9%89%E0%B8%B2"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "Wemby",
+          "tweet_count": 25098,
+          "url": "https://x.com/search?q=Wemby"
+        },
+        {
+          "name": "Afghanistan",
+          "tweet_count": 166692,
+          "url": "https://x.com/search?q=Afghanistan"
+        },
+        {
+          "name": "WLFI",
+          "tweet_count": 9873,
+          "url": "https://x.com/search?q=WLFI"
+        },
+        {
+          "name": "GO GO JOSSGAWIN GUINZLY",
+          "tweet_count": 182379,
+          "url": "https://x.com/search?q=GO%20GO%20JOSSGAWIN%20GUINZLY"
+        }
+      ]
+    },
+    "canada": {
+      "woeid": 23424775,
+      "name": "Canada",
+      "country_code": "CA",
+      "trends": [
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving",
+          "samples": [
+            {
+              "id": "2115806566448328755",
+              "text": "On Thanksgiving Day the turkey owns the oven from 11 to 4.\n\nPlan appetizers that never need it. Three zones:\n\nThe board: cheese, pears, olives.\nThe bowl: a cold dip.\nThe burner: one pot on low.\n\nOut…",
+              "url": "https://x.com/TheGourmetHost/status/2115806566448328755",
+              "lang": null,
+              "like_count": 0
+            },
+            {
+              "id": "2115806036728701101",
+              "text": "Thanksgiving Thursday #thanksgivingthursday #thanksgiving #thursday #thursdaythanksgiving #thanks #thankGod #Grateful #ThanksGiving #HolyName https://t.co/IANOtGNaSM",
+              "url": "https://x.com/tog_ministries/status/2115806036728701101",
+              "lang": null,
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday",
+          "samples": [
+            {
+              "id": "2115865497636061387",
+              "text": "CREATE MULTIPLE OFFERS THIS BLACK FRIDAY.\nCREATE MULTIPLE OFFERS THIS BLACK FRIDAY.\nCREATE MULTIPLE OFFERS THIS BLACK FRIDAY.\nCREATE MULTIPLE OFFERS THIS BLACK FRIDAY.\nCREATE MULTIPLE OFFERS THIS BLA…",
+              "url": "https://x.com/abonyi_maryann/status/2115865497636061387",
+              "lang": "en",
+              "like_count": 9
+            },
+            {
+              "id": "2120090440401895672",
+              "text": "今日開始したBlack Fridayセール！\nhttps://t.co/wBZWAZ9Hji\n\nQuantum DSP Black Friday Early Access Sale\n\nThe Him DSP Black Friday Early Access Sale (Exclusive)\n\nWavesfactory Black Friday Sale\n\nSonuscore Black Fri…",
+              "url": "https://x.com/PIBJapan/status/2120090440401895672",
+              "lang": "ja",
+              "like_count": 6
+            }
+          ]
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "Quebec",
+          "tweet_count": 27020,
+          "url": "https://x.com/search?q=Quebec"
+        },
+        {
+          "name": "#WomenConverge2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23WomenConverge2026"
+        },
+        {
+          "name": "Michkov",
+          "tweet_count": 11285,
+          "url": "https://x.com/search?q=Michkov"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "Jazz",
+          "tweet_count": 34856,
+          "url": "https://x.com/search?q=Jazz"
+        },
+        {
+          "name": "Charter",
+          "tweet_count": 9211,
+          "url": "https://x.com/search?q=Charter"
+        },
+        {
+          "name": "SOGI",
+          "tweet_count": 4230,
+          "url": "https://x.com/search?q=SOGI"
+        },
+        {
+          "name": "Bo Nix",
+          "tweet_count": 39203,
+          "url": "https://x.com/search?q=Bo%20Nix"
+        },
+        {
+          "name": "Supreme Court",
+          "tweet_count": 131308,
+          "url": "https://x.com/search?q=Supreme%20Court"
+        },
+        {
+          "name": "Broncos",
+          "tweet_count": 59238,
+          "url": "https://x.com/search?q=Broncos"
+        },
+        {
+          "name": "Tocchet",
+          "tweet_count": 5629,
+          "url": "https://x.com/search?q=Tocchet"
+        },
+        {
+          "name": "Cowboys",
+          "tweet_count": 58724,
+          "url": "https://x.com/search?q=Cowboys"
+        },
+        {
+          "name": "Steelers",
+          "tweet_count": 110744,
+          "url": "https://x.com/search?q=Steelers"
+        },
+        {
+          "name": "Luka",
+          "tweet_count": 82611,
+          "url": "https://x.com/search?q=Luka"
+        },
+        {
+          "name": "Canada is a Christian",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Canada%20is%20a%20Christian"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "Rodgers",
+          "tweet_count": 102180,
+          "url": "https://x.com/search?q=Rodgers"
+        }
+      ]
+    },
+    "mexico": {
+      "woeid": 23424900,
+      "name": "Mexico",
+      "country_code": "MX",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#LamansionVIP2",
+          "tweet_count": 35224,
+          "url": "https://x.com/search?q=%23LamansionVIP2",
+          "samples": [
+            {
+              "id": "2116753178800615519",
+              "text": "Mi favorito #Team🦜#lamansiónvip2 #favotito #JoãoFerreira @Ujaoferreira https://t.co/xWYvaZPjYt",
+              "url": "https://x.com/maggie2886/status/2116753178800615519",
+              "lang": "es",
+              "like_count": 25
+            },
+            {
+              "id": "2115637426286653746",
+              "text": "@Azteca #LaMansionVip2",
+              "url": "https://x.com/bizarron_g54996/status/2115637426286653746",
+              "lang": "qme",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Itati",
+          "tweet_count": 13366,
+          "url": "https://x.com/search?q=Itati"
+        },
+        {
+          "name": "Idrissi",
+          "tweet_count": 9526,
+          "url": "https://x.com/search?q=Idrissi"
+        },
+        {
+          "name": "#TraicionVIP",
+          "tweet_count": 2647,
+          "url": "https://x.com/search?q=%23TraicionVIP"
+        },
+        {
+          "name": "Chuy",
+          "tweet_count": 7219,
+          "url": "https://x.com/search?q=Chuy"
+        },
+        {
+          "name": "Jlexis",
+          "tweet_count": 4985,
+          "url": "https://x.com/search?q=Jlexis"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147325,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "AARON X COCA COLA",
+          "tweet_count": 7826,
+          "url": "https://x.com/search?q=AARON%20X%20COCA%20COLA"
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 672700,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "Bo Nix",
+          "tweet_count": 39203,
+          "url": "https://x.com/search?q=Bo%20Nix"
+        },
+        {
+          "name": "Nestlé",
+          "tweet_count": 14846,
+          "url": "https://x.com/search?q=Nestl%C3%A9"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "#blackornoydueñofertas",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23blackornoydue%C3%B1ofertas"
+        },
+        {
+          "name": "Paola",
+          "tweet_count": 22548,
+          "url": "https://x.com/search?q=Paola"
+        },
+        {
+          "name": "Cinépolis",
+          "tweet_count": 10908,
+          "url": "https://x.com/search?q=Cin%C3%A9polis"
+        },
+        {
+          "name": "#lastienditasresisten",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23lastienditasresisten"
+        }
+      ]
+    },
+    "brazil": {
+      "woeid": 23424768,
+      "name": "Brazil",
+      "country_code": "BR",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE",
+          "samples": [
+            {
+              "id": "2126285098748346694",
+              "text": "🔔 28 November 2026 🔔\n#PerthTanaponSchedule & N'Santa & #DOMIIA\n#PerthSanta #PerthTanapon #Santapp\n\nGMMTV STARLYMPICS 2026\n⏰ : 14.00 น. | 02.00 PM (GMT+7) \n📍 : IMPACT Arena, Muang Thong Thani\n\nStart t…",
+              "url": "https://x.com/PerthOfficialTH/status/2126285098748346694",
+              "lang": "en",
+              "like_count": 1087
+            },
+            {
+              "id": "2126465144964444375",
+              "text": "MATCH DAY 🏀⚽🏆🏅\n\nGMMTV STARLYMPICS 2026\n\n🗓 : 28.11.2026\n🔑 : PERTHSANTA DOMIIA FAMIGNITE\n#️⃣ : GMMTVStarlympics2026\n\n⏰ : 03:00 PM 🇵🇭\n📍 : IMPACT Arena, Muang Thong Thani\n\nStart trend \n⏰: 02:00 PM 🇵🇭 \n\n#…",
+              "url": "https://x.com/AllAboutPerthPH/status/2126465144964444375",
+              "lang": "en",
+              "like_count": 63
+            }
+          ]
+        },
+        {
+          "name": "TIPRACHALUNAR LUV POWER 14",
+          "tweet_count": 153281,
+          "url": "https://x.com/search?q=TIPRACHALUNAR%20LUV%20POWER%2014"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "JJJFAM EAGLE POWER",
+          "tweet_count": 123518,
+          "url": "https://x.com/search?q=JJJFAM%20EAGLE%20POWER"
+        },
+        {
+          "name": "#NamtanFilm",
+          "tweet_count": 93990,
+          "url": "https://x.com/search?q=%23NamtanFilm"
+        },
+        {
+          "name": "#ARMYSPROTECTBTS",
+          "tweet_count": 10639,
+          "url": "https://x.com/search?q=%23ARMYSPROTECTBTS"
+        },
+        {
+          "name": "#BTSPROTECT",
+          "tweet_count": 10896,
+          "url": "https://x.com/search?q=%23BTSPROTECT"
+        },
+        {
+          "name": "#BARMYPROTECT",
+          "tweet_count": 10763,
+          "url": "https://x.com/search?q=%23BARMYPROTECT"
+        },
+        {
+          "name": "B-ARMY MASS REPORT",
+          "tweet_count": 10669,
+          "url": "https://x.com/search?q=B-ARMY%20MASS%20REPORT"
+        },
+        {
+          "name": "Tuiuti",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Tuiuti"
+        },
+        {
+          "name": "Luka",
+          "tweet_count": 82611,
+          "url": "https://x.com/search?q=Luka"
+        },
+        {
+          "name": "Lakers",
+          "tweet_count": 43145,
+          "url": "https://x.com/search?q=Lakers"
+        },
+        {
+          "name": "Vila Nova",
+          "tweet_count": 12485,
+          "url": "https://x.com/search?q=Vila%20Nova"
+        },
+        {
+          "name": "Fernando",
+          "tweet_count": 130463,
+          "url": "https://x.com/search?q=Fernando"
+        },
+        {
+          "name": "Afeganistão",
+          "tweet_count": 41272,
+          "url": "https://x.com/search?q=Afeganist%C3%A3o"
+        },
+        {
+          "name": "Hulk",
+          "tweet_count": 19030,
+          "url": "https://x.com/search?q=Hulk"
+        },
+        {
+          "name": "Spurs",
+          "tweet_count": 45750,
+          "url": "https://x.com/search?q=Spurs"
+        }
+      ]
+    },
+    "argentina": {
+      "woeid": 23424747,
+      "name": "Argentina",
+      "country_code": "AR",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE",
+          "samples": [
+            {
+              "id": "2126285098748346694",
+              "text": "🔔 28 November 2026 🔔\n#PerthTanaponSchedule & N'Santa & #DOMIIA\n#PerthSanta #PerthTanapon #Santapp\n\nGMMTV STARLYMPICS 2026\n⏰ : 14.00 น. | 02.00 PM (GMT+7) \n📍 : IMPACT Arena, Muang Thong Thani\n\nStart t…",
+              "url": "https://x.com/PerthOfficialTH/status/2126285098748346694",
+              "lang": "en",
+              "like_count": 1087
+            },
+            {
+              "id": "2126465144964444375",
+              "text": "MATCH DAY 🏀⚽🏆🏅\n\nGMMTV STARLYMPICS 2026\n\n🗓 : 28.11.2026\n🔑 : PERTHSANTA DOMIIA FAMIGNITE\n#️⃣ : GMMTVStarlympics2026\n\n⏰ : 03:00 PM 🇵🇭\n📍 : IMPACT Arena, Muang Thong Thani\n\nStart trend \n⏰: 02:00 PM 🇵🇭 \n\n#…",
+              "url": "https://x.com/AllAboutPerthPH/status/2126465144964444375",
+              "lang": "en",
+              "like_count": 63
+            }
+          ]
+        },
+        {
+          "name": "#estefinde",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23estefinde"
+        },
+        {
+          "name": "Bonelli",
+          "tweet_count": 10131,
+          "url": "https://x.com/search?q=Bonelli"
+        },
+        {
+          "name": "#BuenSabado",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23BuenSabado"
+        },
+        {
+          "name": "Cocos",
+          "tweet_count": 2429,
+          "url": "https://x.com/search?q=Cocos"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "Maia",
+          "tweet_count": 14504,
+          "url": "https://x.com/search?q=Maia"
+        },
+        {
+          "name": "#masterchefjunior",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23masterchefjunior"
+        },
+        {
+          "name": "Afganistán",
+          "tweet_count": 88305,
+          "url": "https://x.com/search?q=Afganist%C3%A1n"
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "Bonansea",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Bonansea"
+        },
+        {
+          "name": "Mayans",
+          "tweet_count": 6410,
+          "url": "https://x.com/search?q=Mayans"
+        },
+        {
+          "name": "#เพิร์ธแซนต้า",
+          "tweet_count": 108776,
+          "url": "https://x.com/search?q=%23%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%98%E0%B9%81%E0%B8%8B%E0%B8%99%E0%B8%95%E0%B9%89%E0%B8%B2"
+        },
+        {
+          "name": "El Senado",
+          "tweet_count": 20484,
+          "url": "https://x.com/search?q=El%20Senado"
+        },
+        {
+          "name": "Colón",
+          "tweet_count": 10464,
+          "url": "https://x.com/search?q=Col%C3%B3n"
+        },
+        {
+          "name": "Londres",
+          "tweet_count": 19496,
+          "url": "https://x.com/search?q=Londres"
+        },
+        {
+          "name": "Quilmes",
+          "tweet_count": 3480,
+          "url": "https://x.com/search?q=Quilmes"
+        },
+        {
+          "name": "Presupuesto 2027",
+          "tweet_count": 6707,
+          "url": "https://x.com/search?q=Presupuesto%202027"
+        },
+        {
+          "name": "Chelsea",
+          "tweet_count": 365816,
+          "url": "https://x.com/search?q=Chelsea"
+        }
+      ]
+    },
+    "chile": {
+      "woeid": 23424782,
+      "name": "Chile",
+      "country_code": "CL",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Jihyo",
+          "tweet_count": 39751,
+          "url": "https://x.com/search?q=Jihyo",
+          "samples": [
+            {
+              "id": "2125118747111469518",
+              "text": "Photographer Roster update with Jihyo for RIMOWA\n\n❝For RIMOWA\n\nJIHYO at the RIMOWA store opening in Gwangju❞\n\n#EMITHAUS #이밋하우스\n#JIHYO #지효 #ジヒョ@EMITHAUS https://t.co/51bBA0yMXU",
+              "url": "https://x.com/WithPJihyo/status/2125118747111469518",
+              "lang": "en",
+              "like_count": 409
+            },
+            {
+              "id": "2116053371702653432",
+              "text": "JIHYO on ONCE JAPAN 『ONCE MAGAZINE vol. 19 - from TWICE to ONCE』\n\n“JIHYO The summer version of me that I love ☼”\n\n#지효 #JIHYO #ジヒョ https://t.co/sS7YPm44bj",
+              "url": "https://x.com/WithPJihyo/status/2116053371702653432",
+              "lang": "en",
+              "like_count": 211
+            }
+          ]
+        },
+        {
+          "name": "#elguatonloyolachv",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23elguatonloyolachv"
+        },
+        {
+          "name": "#Viña2027",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23Vi%C3%B1a2027"
+        },
+        {
+          "name": "Gustavo Meza",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Gustavo%20Meza"
+        },
+        {
+          "name": "Zandra Parisi",
+          "tweet_count": 11647,
+          "url": "https://x.com/search?q=Zandra%20Parisi"
+        },
+        {
+          "name": "#masterchefeliminación",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23masterchefeliminaci%C3%B3n"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "#desempleo",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23desempleo"
+        },
+        {
+          "name": "Pablo Alborán",
+          "tweet_count": 3481,
+          "url": "https://x.com/search?q=Pablo%20Albor%C3%A1n"
+        },
+        {
+          "name": "Laura Pausini",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Laura%20Pausini"
+        },
+        {
+          "name": "La Ley",
+          "tweet_count": 75097,
+          "url": "https://x.com/search?q=La%20Ley"
+        },
+        {
+          "name": "fka twigs",
+          "tweet_count": 1659,
+          "url": "https://x.com/search?q=fka%20twigs"
+        },
+        {
+          "name": "felipe parra",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=felipe%20parra"
+        },
+        {
+          "name": "Afganistán",
+          "tweet_count": 88305,
+          "url": "https://x.com/search?q=Afganist%C3%A1n"
+        },
+        {
+          "name": "Monika",
+          "tweet_count": 56556,
+          "url": "https://x.com/search?q=Monika"
+        },
+        {
+          "name": "caso muela",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=caso%20muela"
+        },
+        {
+          "name": "FARRUKO",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=FARRUKO"
+        },
+        {
+          "name": "The Strokes",
+          "tweet_count": 5563,
+          "url": "https://x.com/search?q=The%20Strokes"
+        },
+        {
+          "name": "Walmart",
+          "tweet_count": 21318,
+          "url": "https://x.com/search?q=Walmart"
+        }
+      ]
+    },
+    "uk": {
+      "woeid": 23424975,
+      "name": "United Kingdom",
+      "country_code": "GB",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "MATCH DAY",
+          "tweet_count": 16704,
+          "url": "https://x.com/search?q=MATCH%20DAY",
+          "samples": [
+            {
+              "id": "2118386036380467659",
+              "text": "MATCH DAY MATCH DAY MATCH DAY\n\n📺 Watch on ESPN+ https://t.co/f6bylDTCQM",
+              "url": "https://x.com/BYUwvolleyball/status/2118386036380467659",
+              "lang": null,
+              "like_count": 50
+            },
+            {
+              "id": "2124454560924049452",
+              "text": "Match day! Match day! Match day!!!\n\n#footfetısh #feetworshi̇p #findomuk #findom #beta #soles #gooner #lfc https://t.co/7yNMXyZIQk",
+              "url": "https://x.com/princess1sla/status/2124454560924049452",
+              "lang": null,
+              "like_count": 24
+            }
+          ]
+        },
+        {
+          "name": "#Caturday",
+          "tweet_count": 1184,
+          "url": "https://x.com/search?q=%23Caturday"
+        },
+        {
+          "name": "#HWCafe",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23HWCafe"
+        },
+        {
+          "name": "GAME OFF",
+          "tweet_count": 23170,
+          "url": "https://x.com/search?q=GAME%20OFF"
+        },
+        {
+          "name": "GAME DAY",
+          "tweet_count": 30848,
+          "url": "https://x.com/search?q=GAME%20DAY"
+        },
+        {
+          "name": "#ASongOrMovieForSmall",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23ASongOrMovieForSmall"
+        },
+        {
+          "name": "Wordle 1,988 X",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Wordle%201%2C988%20X"
+        },
+        {
+          "name": "#PostboxSaturday",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23PostboxSaturday"
+        },
+        {
+          "name": "Southampton",
+          "tweet_count": 14954,
+          "url": "https://x.com/search?q=Southampton"
+        },
+        {
+          "name": "ECHR",
+          "tweet_count": 3925,
+          "url": "https://x.com/search?q=ECHR"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147325,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "Tonda",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Tonda"
+        },
+        {
+          "name": "Boro",
+          "tweet_count": 8276,
+          "url": "https://x.com/search?q=Boro"
+        },
+        {
+          "name": "FA Vase",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=FA%20Vase"
+        },
+        {
+          "name": "Jermaine",
+          "tweet_count": 85492,
+          "url": "https://x.com/search?q=Jermaine"
+        },
+        {
+          "name": "Oba Femi",
+          "tweet_count": 18905,
+          "url": "https://x.com/search?q=Oba%20Femi"
+        },
+        {
+          "name": "Afghanistan",
+          "tweet_count": 166692,
+          "url": "https://x.com/search?q=Afghanistan"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "Rosebank",
+          "tweet_count": 6490,
+          "url": "https://x.com/search?q=Rosebank"
+        }
+      ]
+    },
+    "ireland": {
+      "woeid": 23424803,
+      "name": "Ireland",
+      "country_code": "IE",
+      "trends": [
+        {
+          "name": "PJ Gallagher",
+          "tweet_count": 2240,
+          "url": "https://x.com/search?q=PJ%20Gallagher",
+          "samples": [
+            {
+              "id": "2126461263353983235",
+              "text": "Irish Comedian, PJ Gallagher, Dead at 51\n\n\"LR Comedy said in a statement: “It is with enormous sadness that we confirm the death of PJ Gallagher and said his family and friends were “devastated” and…",
+              "url": "https://x.com/BirdieBittern/status/2126461263353983235",
+              "lang": "en",
+              "like_count": 52
+            },
+            {
+              "id": "2126444333729464596",
+              "text": "This is desperately sad news. 🙏 \n\nPJ Gallagher was an absolutely gifted Comedian, but he was an equally kind, humble & very genuine lad.\n\nHe helped & supported so many others struggling with mental h…",
+              "url": "https://x.com/LaobhaoiseNihE/status/2126444333729464596",
+              "lang": "en",
+              "like_count": 8
+            }
+          ]
+        },
+        {
+          "name": "#irevaus",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23irevaus",
+          "samples": [
+            {
+              "id": "2124293448719307263",
+              "text": "Ah I've just seen we've got another breakfast rugby game next week v Ireland! Saturday morning breakfast rugby. Brilliant after those horrible 2am starts! #IREvAUS #NationsChampionship",
+              "url": "https://x.com/HuwTindall/status/2124293448719307263",
+              "lang": null,
+              "like_count": 24
+            },
+            {
+              "id": "2125893312162787566",
+              "text": "How the Wallabies will line up against Ireland! #IREvAUS https://t.co/iZ9nF4klUp",
+              "url": "https://x.com/PlanetRugby/status/2125893312162787566",
+              "lang": null,
+              "like_count": 4
+            }
+          ]
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 958601,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "#DarkRomance",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23DarkRomance"
+        },
+        {
+          "name": "free to read",
+          "tweet_count": 4299,
+          "url": "https://x.com/search?q=free%20to%20read"
+        },
+        {
+          "name": "#extremehorror",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23extremehorror"
+        },
+        {
+          "name": "Fofana",
+          "tweet_count": 66225,
+          "url": "https://x.com/search?q=Fofana"
+        },
+        {
+          "name": "Alonso",
+          "tweet_count": 126779,
+          "url": "https://x.com/search?q=Alonso"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "#CurrysPurpleFriday",
+          "tweet_count": 10242,
+          "url": "https://x.com/search?q=%23CurrysPurpleFriday"
+        },
+        {
+          "name": "Naked Camera",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Naked%20Camera"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "Rest in Peace",
+          "tweet_count": 28904,
+          "url": "https://x.com/search?q=Rest%20in%20Peace"
+        },
+        {
+          "name": "Chelsea",
+          "tweet_count": 365816,
+          "url": "https://x.com/search?q=Chelsea"
+        },
+        {
+          "name": "#immortalis",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23immortalis"
+        },
+        {
+          "name": "Irwin",
+          "tweet_count": 3076,
+          "url": "https://x.com/search?q=Irwin"
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "Rogers",
+          "tweet_count": 61565,
+          "url": "https://x.com/search?q=Rogers"
+        },
+        {
+          "name": "Henderson",
+          "tweet_count": 25552,
+          "url": "https://x.com/search?q=Henderson"
+        },
+        {
+          "name": "Twickenham",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Twickenham"
+        }
+      ]
+    },
+    "france": {
+      "woeid": 23424819,
+      "name": "France",
+      "country_code": "FR",
+      "trends": [
+        {
+          "name": "#MicromaniaPokemon",
+          "tweet_count": 3445,
+          "url": "https://x.com/search?q=%23MicromaniaPokemon",
+          "samples": [
+            {
+              "id": "2118788275636990224",
+              "text": "#MicromaniaPokémon @EbruYuuce https://t.co/S5brELtwNa",
+              "url": "https://x.com/YuceAnil1/status/2118788275636990224",
+              "lang": "qme",
+              "like_count": 1
+            },
+            {
+              "id": "2120490767642964370",
+              "text": "je participe avec @SophieDuclos et avec #MicromaniaPokémon https://t.co/JD9hnQitvE",
+              "url": "https://x.com/thrsequene55851/status/2120490767642964370",
+              "lang": "fr",
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "#PetitPapaTopAchat",
+          "tweet_count": 14862,
+          "url": "https://x.com/search?q=%23PetitPapaTopAchat",
+          "samples": [
+            {
+              "id": "2117989512563372033",
+              "text": "#PetitPapaTopAchat @TopAchat 🎁 🎄 🎅 😎 https://t.co/G7OwV6UtXD",
+              "url": "https://x.com/AurelInfoTech/status/2117989512563372033",
+              "lang": null,
+              "like_count": 4
+            },
+            {
+              "id": "2122995401406263495",
+              "text": "@TopAchat #PetitPapaTopAchat  svp j’ai vraiment besoin",
+              "url": "https://x.com/nell829/status/2122995401406263495",
+              "lang": null,
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "#blackfridaycdiscount",
+          "tweet_count": 2958,
+          "url": "https://x.com/search?q=%23blackfridaycdiscount"
+        },
+        {
+          "name": "#lespromoscamino",
+          "tweet_count": 2000,
+          "url": "https://x.com/search?q=%23lespromoscamino"
+        },
+        {
+          "name": "Drucker",
+          "tweet_count": 5575,
+          "url": "https://x.com/search?q=Drucker"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "Lisnard",
+          "tweet_count": 41886,
+          "url": "https://x.com/search?q=Lisnard"
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "Bardella",
+          "tweet_count": 24980,
+          "url": "https://x.com/search?q=Bardella"
+        },
+        {
+          "name": "taille m",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=taille%20m"
+        },
+        {
+          "name": "Marseille",
+          "tweet_count": 13628,
+          "url": "https://x.com/search?q=Marseille"
+        },
+        {
+          "name": "Noël",
+          "tweet_count": 50492,
+          "url": "https://x.com/search?q=No%C3%ABl"
+        },
+        {
+          "name": "Canon Français",
+          "tweet_count": 1956,
+          "url": "https://x.com/search?q=Canon%20Fran%C3%A7ais"
+        },
+        {
+          "name": "Guedj",
+          "tweet_count": 2564,
+          "url": "https://x.com/search?q=Guedj"
+        },
+        {
+          "name": "GEMINIFOURTH KEEP FIGHTING",
+          "tweet_count": 251928,
+          "url": "https://x.com/search?q=GEMINIFOURTH%20KEEP%20FIGHTING"
+        },
+        {
+          "name": "Bermudes",
+          "tweet_count": 3129,
+          "url": "https://x.com/search?q=Bermudes"
+        },
+        {
+          "name": "Oba Femi",
+          "tweet_count": 18905,
+          "url": "https://x.com/search?q=Oba%20Femi"
+        },
+        {
+          "name": "Bulgares",
+          "tweet_count": 4719,
+          "url": "https://x.com/search?q=Bulgares"
+        }
+      ]
+    },
+    "spain": {
+      "woeid": 23424950,
+      "name": "Spain",
+      "country_code": "ES",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#JornadaDeReflexión",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23JornadaDeReflexi%C3%B3n",
+          "samples": [
+            {
+              "id": "2126035118707888308",
+              "text": "Mi #jornadadereflexion la hago cada día intentando llegar a casa y tardando 2 horas gracias a que se han cargado rodalies y han llenado las ciudades de atascos monumentales como si fuera algo normal.",
+              "url": "https://x.com/recreabcn/status/2126035118707888308",
+              "lang": null,
+              "like_count": 109
+            },
+            {
+              "id": "2124280701092831552",
+              "text": "#JornadaDeReflexión #ArribaEspaña #AbajoLaDictadura @SanchoBurgos \nHoy el Sancho Pablo ACBurgos no perdió con el EuroPartizán de @BFuenlabrada porque el @cb_tizona @Burgoslavia ganó en Fuenlabrada. h…",
+              "url": "https://x.com/POLITICOliseum/status/2124280701092831552",
+              "lang": null,
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "#Agropopularvinotinto",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23Agropopularvinotinto"
+        },
+        {
+          "name": "#FelizSábado",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23FelizS%C3%A1bado"
+        },
+        {
+          "name": "#GHVIP28N",
+          "tweet_count": 1433,
+          "url": "https://x.com/search?q=%23GHVIP28N"
+        },
+        {
+          "name": "DÍA DE PARTIDO",
+          "tweet_count": 2630,
+          "url": "https://x.com/search?q=D%C3%8DA%20DE%20PARTIDO"
+        },
+        {
+          "name": "Rioja Alavesa",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Rioja%20Alavesa"
+        },
+        {
+          "name": "Médicos Sin Fronteras",
+          "tweet_count": 2440,
+          "url": "https://x.com/search?q=M%C3%A9dicos%20Sin%20Fronteras"
+        },
+        {
+          "name": "Cartagena",
+          "tweet_count": 27039,
+          "url": "https://x.com/search?q=Cartagena"
+        },
+        {
+          "name": "Afganistán",
+          "tweet_count": 88305,
+          "url": "https://x.com/search?q=Afganist%C3%A1n"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "Racing",
+          "tweet_count": 41036,
+          "url": "https://x.com/search?q=Racing"
+        },
+        {
+          "name": "Borrell",
+          "tweet_count": 5147,
+          "url": "https://x.com/search?q=Borrell"
+        },
+        {
+          "name": "Sábado 28",
+          "tweet_count": 9246,
+          "url": "https://x.com/search?q=S%C3%A1bado%2028"
+        },
+        {
+          "name": "Los Planetas",
+          "tweet_count": 3216,
+          "url": "https://x.com/search?q=Los%20Planetas"
+        },
+        {
+          "name": "Almodóvar",
+          "tweet_count": 18493,
+          "url": "https://x.com/search?q=Almod%C3%B3var"
+        },
+        {
+          "name": "Viva España",
+          "tweet_count": 5784,
+          "url": "https://x.com/search?q=Viva%20Espa%C3%B1a"
+        },
+        {
+          "name": "Adviento",
+          "tweet_count": 2168,
+          "url": "https://x.com/search?q=Adviento"
+        },
+        {
+          "name": "Blanca Romero",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Blanca%20Romero"
+        },
+        {
+          "name": "#N1CanalFiesta48",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23N1CanalFiesta48"
+        }
+      ]
+    },
+    "germany": {
+      "woeid": 23424829,
+      "name": "Germany",
+      "country_code": "DE",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving",
+          "samples": [
+            {
+              "id": "2115806566448328755",
+              "text": "On Thanksgiving Day the turkey owns the oven from 11 to 4.\n\nPlan appetizers that never need it. Three zones:\n\nThe board: cheese, pears, olives.\nThe bowl: a cold dip.\nThe burner: one pot on low.\n\nOut…",
+              "url": "https://x.com/TheGourmetHost/status/2115806566448328755",
+              "lang": null,
+              "like_count": 0
+            },
+            {
+              "id": "2115806036728701101",
+              "text": "Thanksgiving Thursday #thanksgivingthursday #thanksgiving #thursday #thursdaythanksgiving #thanks #thankGod #Grateful #ThanksGiving #HolyName https://t.co/IANOtGNaSM",
+              "url": "https://x.com/tog_ministries/status/2115806036728701101",
+              "lang": null,
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Publikum",
+          "tweet_count": 3720,
+          "url": "https://x.com/search?q=Publikum"
+        },
+        {
+          "name": "Nius",
+          "tweet_count": 9210,
+          "url": "https://x.com/search?q=Nius"
+        },
+        {
+          "name": "Druckerei",
+          "tweet_count": 3384,
+          "url": "https://x.com/search?q=Druckerei"
+        },
+        {
+          "name": "#schlefaz",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23schlefaz"
+        },
+        {
+          "name": "#svwbmg",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23svwbmg"
+        },
+        {
+          "name": "Schröder",
+          "tweet_count": 5117,
+          "url": "https://x.com/search?q=Schr%C3%B6der"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "Poschardt",
+          "tweet_count": 6106,
+          "url": "https://x.com/search?q=Poschardt"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Michael Hatzius",
+          "tweet_count": 1071,
+          "url": "https://x.com/search?q=Michael%20Hatzius"
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "#cleopatrawong",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23cleopatrawong"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "#goodbyedeutschland",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23goodbyedeutschland"
+        },
+        {
+          "name": "Heino",
+          "tweet_count": 3642,
+          "url": "https://x.com/search?q=Heino"
+        },
+        {
+          "name": "Start ins Wochenende",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Start%20ins%20Wochenende"
+        },
+        {
+          "name": "Schönen Samstag",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Sch%C3%B6nen%20Samstag"
+        },
+        {
+          "name": "Pressefreiheit",
+          "tweet_count": 2889,
+          "url": "https://x.com/search?q=Pressefreiheit"
+        }
+      ]
+    },
+    "italy": {
+      "woeid": 23424853,
+      "name": "Italy",
+      "country_code": "IT",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica",
+          "samples": [
+            {
+              "id": "2118422925669769418",
+              "text": "DRUMCODE x ELROW COSTA RICA 🇨🇷\n\nWe land in Costa Rica on 13 February, taking over the second stage for @elrow_. Full lineup announcement coming soon. \n\n📍 Centro de Convenciones, Costa Rica\n📆 13 Febru…",
+              "url": "https://x.com/drumcoderecords/status/2118422925669769418",
+              "lang": "en",
+              "like_count": 22
+            },
+            {
+              "id": "2124108878602256830",
+              "text": "@seilakkkkka @vodimtenigranku Da Costa Rica?\nBem na Costa Rica só temos deputados (57)\nE old que o partido da Laura Fernández tem maioria, 31 dos 57, essa é uma situação muito estranha na Costa Rica…",
+              "url": "https://x.com/babyboy4u17/status/2124108878602256830",
+              "lang": "pt",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Natale",
+          "tweet_count": 8556,
+          "url": "https://x.com/search?q=Natale"
+        },
+        {
+          "name": "#CoppaDavis",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23CoppaDavis"
+        },
+        {
+          "name": "#28novembre",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%2328novembre"
+        },
+        {
+          "name": "Francesca Albanese",
+          "tweet_count": 49454,
+          "url": "https://x.com/search?q=Francesca%20Albanese"
+        },
+        {
+          "name": "#HarryPotter",
+          "tweet_count": 6697,
+          "url": "https://x.com/search?q=%23HarryPotter"
+        },
+        {
+          "name": "Musetti",
+          "tweet_count": 4323,
+          "url": "https://x.com/search?q=Musetti"
+        },
+        {
+          "name": "Libia",
+          "tweet_count": 5652,
+          "url": "https://x.com/search?q=Libia"
+        },
+        {
+          "name": "#DocNelleTueMani4",
+          "tweet_count": 1065,
+          "url": "https://x.com/search?q=%23DocNelleTueMani4"
+        },
+        {
+          "name": "Zelensky",
+          "tweet_count": 42350,
+          "url": "https://x.com/search?q=Zelensky"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Ducati",
+          "tweet_count": 10549,
+          "url": "https://x.com/search?q=Ducati"
+        },
+        {
+          "name": "Colaprico",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Colaprico"
+        },
+        {
+          "name": "Kuwait",
+          "tweet_count": 9012,
+          "url": "https://x.com/search?q=Kuwait"
+        },
+        {
+          "name": "Mediterraneo",
+          "tweet_count": 3466,
+          "url": "https://x.com/search?q=Mediterraneo"
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "Flavio",
+          "tweet_count": 79409,
+          "url": "https://x.com/search?q=Flavio"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        }
+      ]
+    },
+    "denmark": {
+      "woeid": 23424796,
+      "name": "Denmark",
+      "country_code": "DK",
+      "trends": [
+        {
+          "name": "Happy Thanksgiving",
+          "tweet_count": 242264,
+          "url": "https://x.com/search?q=Happy%20Thanksgiving",
+          "samples": [
+            {
+              "id": "2115901235463381474",
+              "text": "happy thanksgiving https://t.co/RPNj75w2jW",
+              "url": "https://x.com/burritoprophet/status/2115901235463381474",
+              "lang": "en",
+              "like_count": 30
+            },
+            {
+              "id": "2115851670961688699",
+              "text": "Happy thanksgiving 🤎 https://t.co/qwujHlEUYm",
+              "url": "https://x.com/alejan_dravlq/status/2115851670961688699",
+              "lang": "en",
+              "like_count": 22
+            }
+          ]
+        },
+        {
+          "name": "Tommy Robinson",
+          "tweet_count": 5628,
+          "url": "https://x.com/search?q=Tommy%20Robinson",
+          "samples": [
+            {
+              "id": "2126057178666815885",
+              "text": "@Searchlight_mag How would Searchlight know that Tommy Robinson is lying?\nWhy should we believe Searchlight over Tommy Robinson? Where is the proof who is lying? What has Tommy Robinson got to gain b…",
+              "url": "https://x.com/TurnerBarr40563/status/2126057178666815885",
+              "lang": "en",
+              "like_count": 12
+            },
+            {
+              "id": "2116994145361502508",
+              "text": "@ABridgen @grok Who stated in the epsteins files that Tommy Robinson was cheap at any price. Also have Danny tommo and Tommy Robinson taken funding from Isreal",
+              "url": "https://x.com/go_mindful/status/2116994145361502508",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "Fofana",
+          "tweet_count": 66225,
+          "url": "https://x.com/search?q=Fofana"
+        },
+        {
+          "name": "mona juul",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=mona%20juul"
+        },
+        {
+          "name": "haderslev",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=haderslev"
+        },
+        {
+          "name": "#Crypto",
+          "tweet_count": 9197,
+          "url": "https://x.com/search?q=%23Crypto"
+        },
+        {
+          "name": "Palmer",
+          "tweet_count": 46819,
+          "url": "https://x.com/search?q=Palmer"
+        },
+        {
+          "name": "Alonso",
+          "tweet_count": 126779,
+          "url": "https://x.com/search?q=Alonso"
+        },
+        {
+          "name": "Hasan",
+          "tweet_count": 65450,
+          "url": "https://x.com/search?q=Hasan"
+        },
+        {
+          "name": "Chelsea",
+          "tweet_count": 365816,
+          "url": "https://x.com/search?q=Chelsea"
+        },
+        {
+          "name": "Rasmus",
+          "tweet_count": 1214,
+          "url": "https://x.com/search?q=Rasmus"
+        },
+        {
+          "name": "markgraf",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=markgraf"
+        },
+        {
+          "name": "Sending",
+          "tweet_count": 101770,
+          "url": "https://x.com/search?q=Sending"
+        },
+        {
+          "name": "Spanien",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Spanien"
+        },
+        {
+          "name": "USAID",
+          "tweet_count": 314838,
+          "url": "https://x.com/search?q=USAID"
+        },
+        {
+          "name": "Italy",
+          "tweet_count": 27126,
+          "url": "https://x.com/search?q=Italy"
+        },
+        {
+          "name": "Iranians",
+          "tweet_count": 7156,
+          "url": "https://x.com/search?q=Iranians"
+        },
+        {
+          "name": "#Ripple",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23Ripple"
+        },
+        {
+          "name": "Indien",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Indien"
+        }
+      ]
+    },
+    "russia": {
+      "woeid": 23424936,
+      "name": "Russia",
+      "country_code": "RU",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#LoversAndGangstersEP5",
+          "tweet_count": 233343,
+          "url": "https://x.com/search?q=%23LoversAndGangstersEP5",
+          "samples": [
+            {
+              "id": "2117286881562152986",
+              "text": "เปิดตัวเจอร์รี่ร่างมนุษย์ กัปตันเรือแจฮีอีจุนเขามาละ เริ่ม #LoveinDisguise #LoversAndGangstersEP5 https://t.co/jdEmVitEo4",
+              "url": "https://x.com/65thkn/status/2117286881562152986",
+              "lang": "th",
+              "like_count": 39
+            },
+            {
+              "id": "2124828634884239422",
+              "text": "มันยังไงเฮีย😂@LoversGangsters \n\nFORCEBOOK LAG EP5\n#LoversAndGangstersEP5 https://t.co/FBvdQlKgqj",
+              "url": "https://x.com/woflar/status/2124828634884239422",
+              "lang": "und",
+              "like_count": 18
+            }
+          ]
+        },
+        {
+          "name": "Happy Thanksgiving",
+          "tweet_count": 242264,
+          "url": "https://x.com/search?q=Happy%20Thanksgiving"
+        },
+        {
+          "name": "FORCEBOOK LAG EP5",
+          "tweet_count": 92880,
+          "url": "https://x.com/search?q=FORCEBOOK%20LAG%20EP5"
+        },
+        {
+          "name": "GREATBRIGHT LAG EP5",
+          "tweet_count": 15686,
+          "url": "https://x.com/search?q=GREATBRIGHT%20LAG%20EP5"
+        },
+        {
+          "name": "dino wire",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=dino%20wire"
+        },
+        {
+          "name": "#xikers",
+          "tweet_count": 1829,
+          "url": "https://x.com/search?q=%23xikers"
+        },
+        {
+          "name": "Black Friday",
+          "tweet_count": 671110,
+          "url": "https://x.com/search?q=Black%20Friday"
+        },
+        {
+          "name": "#dandysworld",
+          "tweet_count": 58987,
+          "url": "https://x.com/search?q=%23dandysworld"
+        },
+        {
+          "name": "Питер",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D0%9F%D0%B8%D1%82%D0%B5%D1%80"
+        },
+        {
+          "name": "#Commission",
+          "tweet_count": 15193,
+          "url": "https://x.com/search?q=%23Commission"
+        },
+        {
+          "name": "USAID",
+          "tweet_count": 314838,
+          "url": "https://x.com/search?q=USAID"
+        },
+        {
+          "name": "rutube",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=rutube"
+        },
+        {
+          "name": "обожаю",
+          "tweet_count": 1040,
+          "url": "https://x.com/search?q=%D0%BE%D0%B1%D0%BE%D0%B6%D0%B0%D1%8E"
+        },
+        {
+          "name": "переходите по ссылке",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B5"
+        },
+        {
+          "name": "Алиса",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D0%90%D0%BB%D0%B8%D1%81%D0%B0"
+        },
+        {
+          "name": "MIGRATION COMPLETED",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=MIGRATION%20COMPLETED"
+        },
+        {
+          "name": "Выглядит",
+          "tweet_count": 2383,
+          "url": "https://x.com/search?q=%D0%92%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4%D0%B8%D1%82"
+        },
+        {
+          "name": "Russian",
+          "tweet_count": 152697,
+          "url": "https://x.com/search?q=Russian"
+        },
+        {
+          "name": "НАТО",
+          "tweet_count": 1426,
+          "url": "https://x.com/search?q=%D0%9D%D0%90%D0%A2%D0%9E"
+        }
+      ]
+    },
+    "turkey": {
+      "woeid": 23424969,
+      "name": "Turkey",
+      "country_code": "TR",
+      "trends": [
+        {
+          "name": "#FonStopajlariKanunlaVerilsin",
+          "tweet_count": 2903,
+          "url": "https://x.com/search?q=%23FonStopajlariKanunlaVerilsin",
+          "samples": [
+            {
+              "id": "2126606755832504592",
+              "text": "Ödemeler derhal tamamlansın.\n\nHalkAnaparasini Yuzde10BileAlamadi\nFonzedeninTalebi TamAnaParaTufe\n\n#FonStopajlariKanunlaVerilsin\n#FonStopajlariKanunlaVerilsin",
+              "url": "https://x.com/IbrahimKar69414/status/2126606755832504592",
+              "lang": "tr",
+              "like_count": 32
+            },
+            {
+              "id": "2126627682922238015",
+              "text": "Devlet halkı hırsızlara kurban edemez, ediyorsa hırsız bellidir. \n\nFatmaBetulAnaParaFaiziyleAldi\nHalkAnaparasini Yuzde10BileAlamadi\nFonzedeninTalebi TamAnaParaTufe\n#HasanDoganArastirilsin\n#UsameErdog…",
+              "url": "https://x.com/iasiranun/status/2126627682922238015",
+              "lang": "tr",
+              "like_count": 3
+            }
+          ]
+        },
+        {
+          "name": "#UsameErdoganArastirilsin",
+          "tweet_count": 2621,
+          "url": "https://x.com/search?q=%23UsameErdoganArastirilsin",
+          "samples": [
+            {
+              "id": "2126614988307497219",
+              "text": "FatmaBetulAnaParaFaiziyleAldi\nHalkAnaparasini alamadı \nFonzedeninTalebi TamAnaParaTufe\n#HasanDoganArastirilsin\n#UsameErdoganArastirilsin\n#FonStopajlariKanunlaVerilsin\n#UsameErdoganArastirilsin",
+              "url": "https://x.com/Hseyin23474446/status/2126614988307497219",
+              "lang": null,
+              "like_count": 8
+            },
+            {
+              "id": "2126625007895785597",
+              "text": "Araştırmalar şart. #HasanDoganArastirilsin #UsameErdoganArastirilsin diyoruz. Çünkü FatmaBetulAnaParaFaiziyleAldi ama halk mağdur.\n\nFatmaBetulAnaParaFaiziyleAldi\nHalkAnaparasini Yuzde10BileAlamadi\nFo…",
+              "url": "https://x.com/AysunKayma89276/status/2126625007895785597",
+              "lang": null,
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "#HasanDoganArastirilsin",
+          "tweet_count": 3267,
+          "url": "https://x.com/search?q=%23HasanDoganArastirilsin"
+        },
+        {
+          "name": "#Cumartesi",
+          "tweet_count": 2988,
+          "url": "https://x.com/search?q=%23Cumartesi"
+        },
+        {
+          "name": "FatmaBetulAnaParaFaiziyleAldi",
+          "tweet_count": 10075,
+          "url": "https://x.com/search?q=FatmaBetulAnaParaFaiziyleAldi"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "Tahir Elçi",
+          "tweet_count": 1430,
+          "url": "https://x.com/search?q=Tahir%20El%C3%A7i"
+        },
+        {
+          "name": "Burak Elmas",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Burak%20Elmas"
+        },
+        {
+          "name": "Umut Akdoğan",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Umut%20Akdo%C4%9Fan"
+        },
+        {
+          "name": "Burhanettin Bulut",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Burhanettin%20Bulut"
+        },
+        {
+          "name": "Veli Ağbaba",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Veli%20A%C4%9Fbaba"
+        },
+        {
+          "name": "Ailem Güvende",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Ailem%20G%C3%BCvende"
+        },
+        {
+          "name": "Linet",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Linet"
+        },
+        {
+          "name": "Kaybolan 10",
+          "tweet_count": 4225,
+          "url": "https://x.com/search?q=Kaybolan%2010"
+        },
+        {
+          "name": "Dört Ayaklı Minare",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=D%C3%B6rt%20Ayakl%C4%B1%20Minare"
+        },
+        {
+          "name": "DEVLETİMİZ VAR OLSUN",
+          "tweet_count": 3176,
+          "url": "https://x.com/search?q=DEVLET%C4%B0M%C4%B0Z%20VAR%20OLSUN"
+        },
+        {
+          "name": "Serdar Turhan",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Serdar%20Turhan"
+        },
+        {
+          "name": "Mustafa Cengiz",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Mustafa%20Cengiz"
+        },
+        {
+          "name": "Gökhan Zeybek",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=G%C3%B6khan%20Zeybek"
+        },
+        {
+          "name": "Özdemir Göktaş",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%C3%96zdemir%20G%C3%B6kta%C5%9F"
+        }
+      ]
+    },
+    "egypt": {
+      "woeid": 23424802,
+      "name": "Egypt",
+      "country_code": "EG",
+      "trends": [
+        {
+          "name": "#الوطن_امانه_وامنه_خط_احمر",
+          "tweet_count": 1001,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D9%88%D8%B7%D9%86_%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%88%D8%A7%D9%85%D9%86%D9%87_%D8%AE%D8%B7_%D8%A7%D8%AD%D9%85%D8%B1",
+          "samples": [
+            {
+              "id": "2126455393224134996",
+              "text": "#الوطن_امانه_وامنه_خط_احمر \n\nاعظم رحمة في الوجود ان الله موجود https://t.co/A3bOm4MLqT",
+              "url": "https://x.com/nawalwazeer9/status/2126455393224134996",
+              "lang": "ar",
+              "like_count": 16
+            },
+            {
+              "id": "2126422105508007985",
+              "text": "#الوطن_امانه_وامنه_خط_احمر\n.\n🇸🇦\nرب اجعل هذا البلد آمنا https://t.co/yZiqpIJSJp",
+              "url": "https://x.com/Meshari935864/status/2126422105508007985",
+              "lang": "ar",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#جمعه_مباركه",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D8%AC%D9%85%D8%B9%D9%87_%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%87"
+        },
+        {
+          "name": "عمرو أديب",
+          "tweet_count": 1660,
+          "url": "https://x.com/search?q=%D8%B9%D9%85%D8%B1%D9%88%20%D8%A3%D8%AF%D9%8A%D8%A8"
+        },
+        {
+          "name": "وسط الطريق",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82"
+        },
+        {
+          "name": "#الاتحاد_نيوم",
+          "tweet_count": 13450,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D9%86%D9%8A%D9%88%D9%85"
+        },
+        {
+          "name": "الطريق الدايري",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%AF%D8%A7%D9%8A%D8%B1%D9%8A"
+        },
+        {
+          "name": "#حريق_الوراق",
+          "tweet_count": 2071,
+          "url": "https://x.com/search?q=%23%D8%AD%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82"
+        },
+        {
+          "name": "اليوم السبت",
+          "tweet_count": 4431,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA"
+        },
+        {
+          "name": "الدوري الامريكي",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D9%8A"
+        },
+        {
+          "name": "ذوي الهمم",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B0%D9%88%D9%8A%20%D8%A7%D9%84%D9%87%D9%85%D9%85"
+        },
+        {
+          "name": "بني سويف",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81"
+        },
+        {
+          "name": "28 نوفمبر 2026",
+          "tweet_count": 1158,
+          "url": "https://x.com/search?q=28%20%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1%202026"
+        },
+        {
+          "name": "كولومبوس كرو",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%88%D8%B3%20%D9%83%D8%B1%D9%88"
+        },
+        {
+          "name": "الافريقي التونسي",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A"
+        },
+        {
+          "name": "علي الدايري",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%AF%D8%A7%D9%8A%D8%B1%D9%8A"
+        },
+        {
+          "name": "عصام محمود",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B9%D8%B5%D8%A7%D9%85%20%D9%85%D8%AD%D9%85%D9%88%D8%AF"
+        },
+        {
+          "name": "فورست",
+          "tweet_count": 1033,
+          "url": "https://x.com/search?q=%D9%81%D9%88%D8%B1%D8%B3%D8%AA"
+        },
+        {
+          "name": "المنصورة",
+          "tweet_count": 13520,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9"
+        },
+        {
+          "name": "تشيلسي",
+          "tweet_count": 4959,
+          "url": "https://x.com/search?q=%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A"
+        }
+      ]
+    },
+    "saudi_arabia": {
+      "woeid": 23424938,
+      "name": "Saudi Arabia",
+      "country_code": "SA",
+      "trends": [
+        {
+          "name": "#كلمه_ولو__جبرر_خاطر",
+          "tweet_count": 1123,
+          "url": "https://x.com/search?q=%23%D9%83%D9%84%D9%85%D9%87_%D9%88%D9%84%D9%88__%D8%AC%D8%A8%D8%B1%D8%B1_%D8%AE%D8%A7%D8%B7%D8%B1",
+          "samples": [
+            {
+              "id": "2126572795039457734",
+              "text": "#كلمه_ولو__جبرر_خاطر\n#صباح_الخير https://t.co/PkLFODdyQb",
+              "url": "https://x.com/n19osh/status/2126572795039457734",
+              "lang": "qht",
+              "like_count": 3
+            },
+            {
+              "id": "2126617902816407761",
+              "text": "#كلمه_ولو__جبرر_خاطر\nالحياة تستحق التعب",
+              "url": "https://x.com/qbp_8/status/2126617902816407761",
+              "lang": "ar",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "#الوطن_امانه_وامنه_خط_احمر",
+          "tweet_count": 1001,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D9%88%D8%B7%D9%86_%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%88%D8%A7%D9%85%D9%86%D9%87_%D8%AE%D8%B7_%D8%A7%D8%AD%D9%85%D8%B1",
+          "samples": [
+            {
+              "id": "2126455393224134996",
+              "text": "#الوطن_امانه_وامنه_خط_احمر \n\nاعظم رحمة في الوجود ان الله موجود https://t.co/A3bOm4MLqT",
+              "url": "https://x.com/nawalwazeer9/status/2126455393224134996",
+              "lang": "ar",
+              "like_count": 16
+            },
+            {
+              "id": "2126422105508007985",
+              "text": "#الوطن_امانه_وامنه_خط_احمر\n.\n🇸🇦\nرب اجعل هذا البلد آمنا https://t.co/yZiqpIJSJp",
+              "url": "https://x.com/Meshari935864/status/2126422105508007985",
+              "lang": "ar",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "#برنامج_الاجاويد1660",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D9%88%D9%8A%D8%AF1660"
+        },
+        {
+          "name": "#النصر_الحزم",
+          "tweet_count": 2956,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
+        },
+        {
+          "name": "راكان الغامدي",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B1%D8%A7%D9%83%D8%A7%D9%86%20%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D8%AF%D9%8A"
+        },
+        {
+          "name": "اليوم السبت",
+          "tweet_count": 4431,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "برونسون ريد",
+          "tweet_count": 1595,
+          "url": "https://x.com/search?q=%D8%A8%D8%B1%D9%88%D9%86%D8%B3%D9%88%D9%86%20%D8%B1%D9%8A%D8%AF"
+        },
+        {
+          "name": "اوبا فيمي",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%88%D8%A8%D8%A7%20%D9%81%D9%8A%D9%85%D9%8A"
+        },
+        {
+          "name": "28 نوفمبر",
+          "tweet_count": 2576,
+          "url": "https://x.com/search?q=28%20%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1"
+        },
+        {
+          "name": "علي الصلاه",
+          "tweet_count": 6427,
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D9%87"
+        },
+        {
+          "name": "#الهلال_الاتفاق",
+          "tweet_count": 1265,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82"
+        },
+        {
+          "name": "#محاكاه_الوطن_تجمعنا",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D9%85%D8%AD%D8%A7%D9%83%D8%A7%D9%87_%D8%A7%D9%84%D9%88%D8%B7%D9%86_%D8%AA%D8%AC%D9%85%D8%B9%D9%86%D8%A7"
+        },
+        {
+          "name": "#HilalDay",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23HilalDay"
+        },
+        {
+          "name": "#فهد_عبدالله",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D9%81%D9%87%D8%AF_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87"
+        },
+        {
+          "name": "#٢٠٣٠_بلا_نقاب59",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D9%A2%D9%A0%D9%A3%D9%A0_%D8%A8%D9%84%D8%A7_%D9%86%D9%82%D8%A7%D8%A859"
+        },
+        {
+          "name": "#محاكاه_مونديال_عزيز_قوم",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D9%85%D8%AD%D8%A7%D9%83%D8%A7%D9%87_%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84_%D8%B9%D8%B2%D9%8A%D8%B2_%D9%82%D9%88%D9%85"
+        },
+        {
+          "name": "#رجال_الفجر",
+          "tweet_count": 19590,
+          "url": "https://x.com/search?q=%23%D8%B1%D8%AC%D8%A7%D9%84_%D8%A7%D9%84%D9%81%D8%AC%D8%B1"
+        },
+        {
+          "name": "#الاهلي_التعاون",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A_%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86"
+        },
+        {
+          "name": "#معتقلات_المنازل59",
+          "tweet_count": 3596,
+          "url": "https://x.com/search?q=%23%D9%85%D8%B9%D8%AA%D9%82%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%8459"
+        }
+      ]
+    },
+    "nigeria": {
+      "woeid": 23424908,
+      "name": "Nigeria",
+      "country_code": "NG",
+      "trends": [
+        {
+          "name": "Nexar Numbers",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Nexar%20Numbers",
+          "samples": [
+            {
+              "id": "2126621941062680815",
+              "text": "No long story, what can 300k buy you?\nAdd \"  Nexar Numbers \" to your replies \nto be a winner.\ne. g I will buy foodstuff and pay my debt Nexar Numbers",
+              "url": "https://x.com/ChiefOdogwu_/status/2126621941062680815",
+              "lang": null,
+              "like_count": 21
+            },
+            {
+              "id": "2126624186701316101",
+              "text": "@ChiefOdogwu_ This will put food on my table and sort my school fees sir . Sir Odogwu please bless me this time 🙏🙏\n\nNexar Numbers\nNexar Numbers",
+              "url": "https://x.com/sochfav/status/2126624186701316101",
+              "lang": null,
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Brentford",
+          "tweet_count": 17538,
+          "url": "https://x.com/search?q=Brentford",
+          "samples": [
+            {
+              "id": "2122031103519383878",
+              "text": "@inHighburyN5 They also got a Brentford player sent off same way McAllister tried to get Noni sent off at Anfield to be able to win the Brentford game.\n\nA club that cheats to win matches @LFC",
+              "url": "https://x.com/Giotechmill/status/2122031103519383878",
+              "lang": null,
+              "like_count": 14
+            },
+            {
+              "id": "2117853566270595130",
+              "text": "Brentford squad photo 1979\n\n#BFC #Brentford #Bees https://t.co/zJBrFHzzA4",
+              "url": "https://x.com/footballmemorys/status/2117853566270595130",
+              "lang": null,
+              "like_count": 9
+            }
+          ]
+        },
+        {
+          "name": "#WomenConverge2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23WomenConverge2026"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "#RenewedHopeInEnugu",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23RenewedHopeInEnugu"
+        },
+        {
+          "name": "Alaves",
+          "tweet_count": 8684,
+          "url": "https://x.com/search?q=Alaves"
+        },
+        {
+          "name": "Afghanistan",
+          "tweet_count": 167382,
+          "url": "https://x.com/search?q=Afghanistan"
+        },
+        {
+          "name": "Oba Femi",
+          "tweet_count": 18905,
+          "url": "https://x.com/search?q=Oba%20Femi"
+        },
+        {
+          "name": "Inter Miami",
+          "tweet_count": 23798,
+          "url": "https://x.com/search?q=Inter%20Miami"
+        },
+        {
+          "name": "Bronson Reed",
+          "tweet_count": 147986,
+          "url": "https://x.com/search?q=Bronson%20Reed"
+        },
+        {
+          "name": "Tacha",
+          "tweet_count": 1904,
+          "url": "https://x.com/search?q=Tacha"
+        },
+        {
+          "name": "#bolu",
+          "tweet_count": 13663,
+          "url": "https://x.com/search?q=%23bolu"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "Taliban",
+          "tweet_count": 56866,
+          "url": "https://x.com/search?q=Taliban"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Essence",
+          "tweet_count": 21042,
+          "url": "https://x.com/search?q=Essence"
+        },
+        {
+          "name": "$WLFI",
+          "tweet_count": 2344,
+          "url": "https://x.com/search?q=%24WLFI"
+        },
+        {
+          "name": "Southern Kaduna",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Southern%20Kaduna"
+        },
+        {
+          "name": "Old Trafford",
+          "tweet_count": 7470,
+          "url": "https://x.com/search?q=Old%20Trafford"
+        },
+        {
+          "name": "Casemiro",
+          "tweet_count": 3777,
+          "url": "https://x.com/search?q=Casemiro"
+        }
+      ]
+    },
+    "ghana": {
+      "woeid": 23424824,
+      "name": "Ghana",
+      "country_code": "GH",
+      "trends": [
+        {
+          "name": "#ExploreAhyiresu",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23ExploreAhyiresu",
+          "samples": [
+            {
+              "id": "2126615354868916343",
+              "text": "A sauna, a steam room and a Hammam. The Farmhouse Spa gives you three good reasons to clear your afternoon. #ExploreAhyiresu https://t.co/L1kTAmCiBP",
+              "url": "https://x.com/Ice_Moni1/status/2126615354868916343",
+              "lang": "en",
+              "like_count": 3
+            },
+            {
+              "id": "2126615293174993274",
+              "text": "From pedal tennis to paintball, Ahyiresu get enough to keep the whole crew busy. Who go pick the first activity? #ExploreAhyiresu https://t.co/Ljv0hmpiAN",
+              "url": "https://x.com/NipabiAgyimi/status/2126615293174993274",
+              "lang": "en",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Alonso",
+          "tweet_count": 126779,
+          "url": "https://x.com/search?q=Alonso",
+          "samples": [
+            {
+              "id": "2122330292526395526",
+              "text": "▪︎H2H en Qualy en agua desde 2022:\nAlonso 8-3 Hamilton\n\n•Primeras Líneas: \nAlonso 1-0 Hamilton\n\n•TOP3s\nAlonso 2-1 Hamilton\n\n▪︎Últimos GGPP en agua:\n\n💚>❤️ Alonso (Aston), adelanta a Hamilton, ambos co…",
+              "url": "https://x.com/f1_opinioness/status/2122330292526395526",
+              "lang": null,
+              "like_count": 118
+            },
+            {
+              "id": "2122154795104665957",
+              "text": "@F1atrasado E se Alonso tivesse ficado na Mclaren pra 2008?\nE Se Alonso tivesse passado o Petrov em 2010?\nE se Alonso tivesse ficado na Ferrari e não tivesse ido pra Mclaren em 2015?\nE se Alonso tive…",
+              "url": "https://x.com/Ricardo35583868/status/2122154795104665957",
+              "lang": null,
+              "like_count": 5
+            }
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "tweet_count": 365816,
+          "url": "https://x.com/search?q=Chelsea"
+        },
+        {
+          "name": "#CasamigosByTMBwoy",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23CasamigosByTMBwoy"
+        },
+        {
+          "name": "#MarryYou",
+          "tweet_count": 10019,
+          "url": "https://x.com/search?q=%23MarryYou"
+        },
+        {
+          "name": "Fofana",
+          "tweet_count": 66225,
+          "url": "https://x.com/search?q=Fofana"
+        },
+        {
+          "name": "#emmanuelissahabudu",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23emmanuelissahabudu"
+        },
+        {
+          "name": "Kombo",
+          "tweet_count": 66462,
+          "url": "https://x.com/search?q=Kombo"
+        },
+        {
+          "name": "Diomande",
+          "tweet_count": 76605,
+          "url": "https://x.com/search?q=Diomande"
+        },
+        {
+          "name": "#UsEmbassyGhanaSaga",
+          "tweet_count": 1237,
+          "url": "https://x.com/search?q=%23UsEmbassyGhanaSaga"
+        },
+        {
+          "name": "Henderson",
+          "tweet_count": 25552,
+          "url": "https://x.com/search?q=Henderson"
+        },
+        {
+          "name": "Rogers",
+          "tweet_count": 61565,
+          "url": "https://x.com/search?q=Rogers"
+        },
+        {
+          "name": "Welbeck",
+          "tweet_count": 13993,
+          "url": "https://x.com/search?q=Welbeck"
+        },
+        {
+          "name": "Nottingham Forest",
+          "tweet_count": 50091,
+          "url": "https://x.com/search?q=Nottingham%20Forest"
+        },
+        {
+          "name": "Emegha",
+          "tweet_count": 25168,
+          "url": "https://x.com/search?q=Emegha"
+        },
+        {
+          "name": "jetour dashing",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=jetour%20dashing"
+        },
+        {
+          "name": "Igor Jesus",
+          "tweet_count": 8990,
+          "url": "https://x.com/search?q=Igor%20Jesus"
+        },
+        {
+          "name": "Oba Femi",
+          "tweet_count": 18905,
+          "url": "https://x.com/search?q=Oba%20Femi"
+        },
+        {
+          "name": "rahim m.",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=rahim%20m."
+        },
+        {
+          "name": "Inter Miami",
+          "tweet_count": 23798,
+          "url": "https://x.com/search?q=Inter%20Miami"
+        }
+      ]
+    },
+    "kenya": {
+      "woeid": 23424863,
+      "name": "Kenya",
+      "country_code": "KE",
+      "trends": [
+        {
+          "name": "#RepentanceIsPremium",
+          "tweet_count": 1959,
+          "url": "https://x.com/search?q=%23RepentanceIsPremium",
+          "samples": [
+            {
+              "id": "2126631694824362483",
+              "text": "#RepentanceIsPremium \nAtitudes de um coração humilde diante de Deus .#RepentanceIsPremium https://t.co/eTgYMOg6UO",
+              "url": "https://x.com/Conceiocand51/status/2126631694824362483",
+              "lang": "pt",
+              "like_count": 2
+            },
+            {
+              "id": "2126625677902258456",
+              "text": "#RepentanceIsPremium https://t.co/2Nf98Kh9O3",
+              "url": "https://x.com/shyesukholy12/status/2126625677902258456",
+              "lang": "qht",
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "MOGO Ni Yetu",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=MOGO%20Ni%20Yetu",
+          "samples": [
+            {
+              "id": "2125129795684254186",
+              "text": "Simu Fresh, Deal Safi! \n\nThe itel A300C brings the style, the vibes, and the features you need without stretching your budget.\n\nCall 0768 469 112 or visit your nearest smartphone dealer to get yours…",
+              "url": "https://x.com/MogoAutoLtd/status/2125129795684254186",
+              "lang": null,
+              "like_count": 5
+            },
+            {
+              "id": "2125123516655685646",
+              "text": "Small price, big flex! \n\n6000mAh battery, big vibes na features za kukuweka ahead.\n\nThe A+200S gives you more reasons to upgrade bila ku-stress mfuko.\n\nCall 0768 469 112 or visit your nearest smartph…",
+              "url": "https://x.com/MogoAutoLtd/status/2125123516655685646",
+              "lang": null,
+              "like_count": 3
+            }
+          ]
+        },
+        {
+          "name": "#MogoNBBC2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23MogoNBBC2026"
+        },
+        {
+          "name": "#MogoBodaConvention",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23MogoBodaConvention"
+        },
+        {
+          "name": "#DasBiblischeWort",
+          "tweet_count": 27707,
+          "url": "https://x.com/search?q=%23DasBiblischeWort"
+        },
+        {
+          "name": "kazi iongee",
+          "tweet_count": 1582,
+          "url": "https://x.com/search?q=kazi%20iongee"
+        },
+        {
+          "name": "Chelsea",
+          "tweet_count": 365816,
+          "url": "https://x.com/search?q=Chelsea"
+        },
+        {
+          "name": "mathia and kiandieri",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=mathia%20and%20kiandieri"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "Kiamutugu",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Kiamutugu"
+        },
+        {
+          "name": "Fofana",
+          "tweet_count": 66225,
+          "url": "https://x.com/search?q=Fofana"
+        },
+        {
+          "name": "Alonso",
+          "tweet_count": 126779,
+          "url": "https://x.com/search?q=Alonso"
+        },
+        {
+          "name": "Obado",
+          "tweet_count": 6246,
+          "url": "https://x.com/search?q=Obado"
+        },
+        {
+          "name": "50% off fridayoffer",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=50%25%20off%20fridayoffer"
+        },
+        {
+          "name": "Sharon",
+          "tweet_count": 32969,
+          "url": "https://x.com/search?q=Sharon"
+        },
+        {
+          "name": "Kamwosor",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Kamwosor"
+        },
+        {
+          "name": "sarit expo centre",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=sarit%20expo%20centre"
+        },
+        {
+          "name": "Not Over",
+          "tweet_count": 114064,
+          "url": "https://x.com/search?q=Not%20Over"
+        },
+        {
+          "name": "africa uncensored exposed",
+          "tweet_count": 1136,
+          "url": "https://x.com/search?q=africa%20uncensored%20exposed"
+        },
+        {
+          "name": "rift valley sports club",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=rift%20valley%20sports%20club"
+        }
+      ]
+    },
+    "south_africa": {
+      "woeid": 23424942,
+      "name": "South Africa",
+      "country_code": "ZA",
+      "trends": [
+        {
+          "name": "#PerfectlyMXDSummer",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23PerfectlyMXDSummer",
+          "samples": [
+            {
+              "id": "2118606475111121180",
+              "text": "@Masala_Sim Yakena Boysin! 🔥🔥🔥 #PerfectlyMXDSummer #MXDRageFestival",
+              "url": "https://x.com/MXDofficial_/status/2118606475111121180",
+              "lang": "tr",
+              "like_count": 1
+            },
+            {
+              "id": "2116847280196092061",
+              "text": "@MXDofficial_ Mfethu @mat_me765 here's a chance for us to win the MXD MERCH! #PerfectlyMXDSummer @MXDOFFICIAL_",
+              "url": "https://x.com/Bopape985/status/2116847280196092061",
+              "lang": "en",
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "#MXDPlettRage",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23MXDPlettRage",
+          "samples": [
+            {
+              "id": "2121196538953375744",
+              "text": "Plett Rage is bringing together our favourite things, and favourite people!\n\nTristain Urwin is bringing a lot of good energy. Press play for a sneak peek of what’s coming for his set. #PerfectlyMXDSu…",
+              "url": "https://x.com/MXDofficial_/status/2121196538953375744",
+              "lang": "en",
+              "like_count": 22
+            },
+            {
+              "id": "2121214191835156946",
+              "text": "@Tshediso_MET #PerfectlyMXDSummer #MXDPlettRage",
+              "url": "https://x.com/MXDofficial_/status/2121214191835156946",
+              "lang": "qme",
+              "like_count": 2
+            }
+          ]
+        },
+        {
+          "name": "#RIPPhumzileMlamboNgcuka",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23RIPPhumzileMlamboNgcuka"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "#OTT4Me",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23OTT4Me"
+        },
+        {
+          "name": "Thabo Mbeki",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Thabo%20Mbeki"
+        },
+        {
+          "name": "LOVE WINS BRIXIE",
+          "tweet_count": 3660,
+          "url": "https://x.com/search?q=LOVE%20WINS%20BRIXIE"
+        },
+        {
+          "name": "Dry Biltong",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Dry%20Biltong"
+        },
+        {
+          "name": "Dada",
+          "tweet_count": 46811,
+          "url": "https://x.com/search?q=Dada"
+        },
+        {
+          "name": "Afghanistan",
+          "tweet_count": 167382,
+          "url": "https://x.com/search?q=Afghanistan"
+        },
+        {
+          "name": "Nota",
+          "tweet_count": 63880,
+          "url": "https://x.com/search?q=Nota"
+        },
+        {
+          "name": "Otta",
+          "tweet_count": 4393,
+          "url": "https://x.com/search?q=Otta"
+        },
+        {
+          "name": "Condolences",
+          "tweet_count": 26635,
+          "url": "https://x.com/search?q=Condolences"
+        },
+        {
+          "name": "Mr Mashaba",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Mr%20Mashaba"
+        },
+        {
+          "name": "#CoronaSunsets",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23CoronaSunsets"
+        },
+        {
+          "name": "#LindokuhleNsele",
+          "tweet_count": 2410,
+          "url": "https://x.com/search?q=%23LindokuhleNsele"
+        },
+        {
+          "name": "#TrixieChristoffels",
+          "tweet_count": 1402,
+          "url": "https://x.com/search?q=%23TrixieChristoffels"
+        },
+        {
+          "name": "#BrixiesBCGangsterLove",
+          "tweet_count": 2585,
+          "url": "https://x.com/search?q=%23BrixiesBCGangsterLove"
+        },
+        {
+          "name": "#ThePinkTable",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23ThePinkTable"
+        }
+      ]
+    },
+    "india": {
+      "woeid": 23424848,
+      "name": "India",
+      "country_code": "IN",
+      "trends": [
+        {
+          "name": "#BestOfEastAdamas",
+          "tweet_count": 1152,
+          "url": "https://x.com/search?q=%23BestOfEastAdamas",
+          "samples": [
+            {
+              "id": "2126632030037594615",
+              "text": "No Badge, No Forklift!\nhttps://t.co/GTvzwUPJOq\n#DMKBetrayedTN #INTUCReunitedByKNTripathi #BestOfEastAdamas #BestOfEastAdamas #MuruganukkuArohara #NaveenTewari #Democracy #Parliament #NZvsIND #SackGam…",
+              "url": "https://x.com/ZakirAliRajnish/status/2126632030037594615",
+              "lang": "en",
+              "like_count": 1
+            },
+            {
+              "id": "2126612125401391444",
+              "text": "Education is more than books; it's about building confidence, creativity, and a brighter future. East Adamas stands for all of this! BestOfEastAdamas\n#BestOfEastAdamas",
+              "url": "https://x.com/VanshikaPa65954/status/2126612125401391444",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#DMKBetrayedTN",
+          "tweet_count": 44940,
+          "url": "https://x.com/search?q=%23DMKBetrayedTN"
+        },
+        {
+          "name": "#NaveenTewari",
+          "tweet_count": 1298,
+          "url": "https://x.com/search?q=%23NaveenTewari"
+        },
+        {
+          "name": "#DelimitationBill",
+          "tweet_count": 22669,
+          "url": "https://x.com/search?q=%23DelimitationBill"
+        },
+        {
+          "name": "नारी शक्ति",
+          "tweet_count": 4305,
+          "url": "https://x.com/search?q=%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "Glance",
+          "tweet_count": 8420,
+          "url": "https://x.com/search?q=Glance"
+        },
+        {
+          "name": "विजय शर्मा",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A4%AF%20%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE"
+        },
+        {
+          "name": "शरद पवार",
+          "tweet_count": 16824,
+          "url": "https://x.com/search?q=%E0%A4%B6%E0%A4%B0%E0%A4%A6%20%E0%A4%AA%E0%A4%B5%E0%A4%BE%E0%A4%B0"
+        },
+        {
+          "name": "UDITI FANGIRLS KA JIJA GULLU",
+          "tweet_count": 3463,
+          "url": "https://x.com/search?q=UDITI%20FANGIRLS%20KA%20JIJA%20GULLU"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "केंद्रीय मंत्रिमंडल",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%E0%A4%95%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A4%B2"
+        },
+        {
+          "name": "Lok Sabha",
+          "tweet_count": 18979,
+          "url": "https://x.com/search?q=Lok%20Sabha"
+        },
+        {
+          "name": "Stalin",
+          "tweet_count": 33562,
+          "url": "https://x.com/search?q=Stalin"
+        },
+        {
+          "name": "CRPF",
+          "tweet_count": 112472,
+          "url": "https://x.com/search?q=CRPF"
+        },
+        {
+          "name": "38 MBBS",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=38%20MBBS"
+        },
+        {
+          "name": "Kunar",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Kunar"
+        }
+      ]
+    },
+    "japan": {
+      "woeid": 23424856,
+      "name": "Japan",
+      "country_code": "JP",
+      "trends": [
+        {
+          "name": "#ベストアーティスト2026",
+          "tweet_count": 308734,
+          "url": "https://x.com/search?q=%23%E3%83%99%E3%82%B9%E3%83%88%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%882026",
+          "samples": [
+            {
+              "id": "2122228037467148708",
+              "text": "日本テレビ｜ランキング\nhttps://t.co/Tqc7JcOICz\n\n◆ 2026年11月15日のアクセスランキング\n\n【番組ランキング】\n2位「XXXX占拠」\n\n【記事ランキング】\n1位「XXXX占拠」\n2位「XXXX占拠」\n3位「ベストアーティスト2026」\n\n武蔵と総合司会でほぼ日テレ占拠✨\n\n#櫻井翔\n#XXXX占拠 #ベストアーティスト2026 https://t.co/cCmge…",
+              "url": "https://x.com/hps_mlimm/status/2122228037467148708",
+              "lang": null,
+              "like_count": 159
+            },
+            {
+              "id": "2122476281006838225",
+              "text": "ベストアーティスト2026 https://t.co/ru7LOJdUQ0 #ベストアーティスト2026 ＃櫻井翔\n改めて　こちらで風を送ろうと思います！\ncoming soonにちょっとだけ期待^ ^翔さんが参加する企画がありますように！",
+              "url": "https://x.com/eoprF5G3ZnzWrzr/status/2122476281006838225",
+              "lang": null,
+              "like_count": 94
+            }
+          ]
+        },
+        {
+          "name": "#なにわ7とジュニア28で世界中に花束を",
+          "tweet_count": 9113,
+          "url": "https://x.com/search?q=%23%E3%81%AA%E3%81%AB%E3%82%8F7%E3%81%A8%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A228%E3%81%A7%E4%B8%96%E7%95%8C%E4%B8%AD%E3%81%AB%E8%8A%B1%E6%9D%9F%E3%82%92",
+          "samples": [
+            {
+              "id": "2126617469309886802",
+              "text": "オープニング😭\n#なにわ7とジュニア28で世界中に花束を\n#なにわ7とジュニア28で世界中に花束を",
+              "url": "https://x.com/chii728_D5/status/2126617469309886802",
+              "lang": null,
+              "like_count": 3
+            },
+            {
+              "id": "2126622078686359959",
+              "text": "#なにわ7とジュニア28で世界中に花束を",
+              "url": "https://x.com/0910_baton/status/2126622078686359959",
+              "lang": null,
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#スパリクWフォローRPCP",
+          "tweet_count": 5367,
+          "url": "https://x.com/search?q=%23%E3%82%B9%E3%83%91%E3%83%AA%E3%82%AFW%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BCRPCP"
+        },
+        {
+          "name": "イシツブテ",
+          "tweet_count": 2220,
+          "url": "https://x.com/search?q=%E3%82%A4%E3%82%B7%E3%83%84%E3%83%96%E3%83%86"
+        },
+        {
+          "name": "#SixTONES_マイオンリー",
+          "tweet_count": 2912,
+          "url": "https://x.com/search?q=%23SixTONES_%E3%83%9E%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%AA%E3%83%BC"
+        },
+        {
+          "name": "#蓮ノ空LLD石川Day1",
+          "tweet_count": 21537,
+          "url": "https://x.com/search?q=%23%E8%93%AE%E3%83%8E%E7%A9%BALLD%E7%9F%B3%E5%B7%9DDay1"
+        },
+        {
+          "name": "イザーク",
+          "tweet_count": 2603,
+          "url": "https://x.com/search?q=%E3%82%A4%E3%82%B6%E3%83%BC%E3%82%AF"
+        },
+        {
+          "name": "なにわちゃん",
+          "tweet_count": 7799,
+          "url": "https://x.com/search?q=%E3%81%AA%E3%81%AB%E3%82%8F%E3%81%A1%E3%82%83%E3%82%93"
+        },
+        {
+          "name": "ウインバリアシオン",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%90%E3%83%AA%E3%82%A2%E3%82%B7%E3%82%AA%E3%83%B3"
+        },
+        {
+          "name": "LiSA",
+          "tweet_count": 372476,
+          "url": "https://x.com/search?q=LiSA"
+        },
+        {
+          "name": "New 3大女優祭",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=New%203%E5%A4%A7%E5%A5%B3%E5%84%AA%E7%A5%AD"
+        },
+        {
+          "name": "事前告知キャンペーン開催中",
+          "tweet_count": 2812,
+          "url": "https://x.com/search?q=%E4%BA%8B%E5%89%8D%E5%91%8A%E7%9F%A5%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E9%96%8B%E5%82%AC%E4%B8%AD"
+        },
+        {
+          "name": "ポケモンいっぱい",
+          "tweet_count": 2699,
+          "url": "https://x.com/search?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84"
+        },
+        {
+          "name": "ストフリ",
+          "tweet_count": 3755,
+          "url": "https://x.com/search?q=%E3%82%B9%E3%83%88%E3%83%95%E3%83%AA"
+        },
+        {
+          "name": "きょもの頭",
+          "tweet_count": 1945,
+          "url": "https://x.com/search?q=%E3%81%8D%E3%82%87%E3%82%82%E3%81%AE%E9%A0%AD"
+        },
+        {
+          "name": "キンプリ",
+          "tweet_count": 6583,
+          "url": "https://x.com/search?q=%E3%82%AD%E3%83%B3%E3%83%97%E3%83%AA"
+        },
+        {
+          "name": "ゆずとポケモン",
+          "tweet_count": 1961,
+          "url": "https://x.com/search?q=%E3%82%86%E3%81%9A%E3%81%A8%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3"
+        },
+        {
+          "name": "クロアチア",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%E3%82%AF%E3%83%AD%E3%82%A2%E3%83%81%E3%82%A2"
+        },
+        {
+          "name": "カビゴン",
+          "tweet_count": 1481,
+          "url": "https://x.com/search?q=%E3%82%AB%E3%83%93%E3%82%B4%E3%83%B3"
+        },
+        {
+          "name": "鈴木達央",
+          "tweet_count": 12001,
+          "url": "https://x.com/search?q=%E9%88%B4%E6%9C%A8%E9%81%94%E5%A4%AE"
+        }
+      ]
+    },
+    "south_korea": {
+      "woeid": 23424868,
+      "name": "South Korea",
+      "country_code": "KR",
+      "trends": [
+        {
+          "name": "#헤르츠노트무사데뷔기원",
+          "tweet_count": 12705,
+          "url": "https://x.com/search?q=%23%ED%97%A4%EB%A5%B4%EC%B8%A0%EB%85%B8%ED%8A%B8%EB%AC%B4%EC%82%AC%EB%8D%B0%EB%B7%94%EA%B8%B0%EC%9B%90",
+          "samples": [
+            {
+              "id": "2126456422586257898",
+              "text": "#헤르츠노트무사데뷔기원",
+              "url": "https://x.com/gongju27725/status/2126456422586257898",
+              "lang": "qht",
+              "like_count": 13
+            },
+            {
+              "id": "2126632771334611176",
+              "text": "#헤르츠노트무사데뷔기원\n제발알아주세요\n#헤르츠노트무사데뷔기원\n허블은공지써주세요\n#헤르츠노트무사데뷔기원\n우리가욕해서무시하는거야?미안해요제발\n#헤르츠노트무사데뷔기원\n제발데뷔만시켜주세요",
+              "url": "https://x.com/tomatotongJoRim/status/2126632771334611176",
+              "lang": "ko",
+              "like_count": 10
+            }
+          ]
+        },
+        {
+          "name": "#한생트친소",
+          "tweet_count": 1003,
+          "url": "https://x.com/search?q=%23%ED%95%9C%EC%83%9D%ED%8A%B8%EC%B9%9C%EC%86%8C",
+          "samples": [
+            {
+              "id": "2123924799198257168",
+              "text": "#한생트친소 #hle트친소 \n기캐제구커 화이팅<!!!!",
+              "url": "https://x.com/gumayusi234/status/2123924799198257168",
+              "lang": null,
+              "like_count": 52
+            },
+            {
+              "id": "2125072926051578231",
+              "text": "#hle트친소 #한생트친소\n26년부터 응원하다가 혼자는 외로워서.,,...\n같이 27한생 응원해용..🫶🍊",
+              "url": "https://x.com/guineagumi/status/2125072926051578231",
+              "lang": null,
+              "like_count": 46
+            }
+          ]
+        },
+        {
+          "name": "#짱바투가만들어낸거센폭풍음중1위",
+          "tweet_count": 2516,
+          "url": "https://x.com/search?q=%23%EC%A7%B1%EB%B0%94%ED%88%AC%EA%B0%80%EB%A7%8C%EB%93%A4%EC%96%B4%EB%82%B8%EA%B1%B0%EC%84%BC%ED%8F%AD%ED%92%8D%EC%9D%8C%EC%A4%911%EC%9C%84"
+        },
+        {
+          "name": "어머뿔자",
+          "tweet_count": 1951,
+          "url": "https://x.com/search?q=%EC%96%B4%EB%A8%B8%EB%BF%94%EC%9E%90"
+        },
+        {
+          "name": "#AngelBite3rdWin",
+          "tweet_count": 7668,
+          "url": "https://x.com/search?q=%23AngelBite3rdWin"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "스트라토",
+          "tweet_count": 1984,
+          "url": "https://x.com/search?q=%EC%8A%A4%ED%8A%B8%EB%9D%BC%ED%86%A0"
+        },
+        {
+          "name": "탐라 포지션",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%ED%83%90%EB%9D%BC%20%ED%8F%AC%EC%A7%80%EC%85%98"
+        },
+        {
+          "name": "발사이즈",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EB%B0%9C%EC%82%AC%EC%9D%B4%EC%A6%88"
+        },
+        {
+          "name": "탐라 사회 실험",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%ED%83%90%EB%9D%BC%20%EC%82%AC%ED%9A%8C%20%EC%8B%A4%ED%97%98"
+        },
+        {
+          "name": "기캐제구",
+          "tweet_count": 1961,
+          "url": "https://x.com/search?q=%EA%B8%B0%EC%BA%90%EC%A0%9C%EA%B5%AC"
+        },
+        {
+          "name": "건강검진",
+          "tweet_count": 1237,
+          "url": "https://x.com/search?q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84"
+        },
+        {
+          "name": "완코소바",
+          "tweet_count": 1954,
+          "url": "https://x.com/search?q=%EC%99%84%EC%BD%94%EC%86%8C%EB%B0%94"
+        },
+        {
+          "name": "과일모찌",
+          "tweet_count": 1968,
+          "url": "https://x.com/search?q=%EA%B3%BC%EC%9D%BC%EB%AA%A8%EC%B0%8C"
+        },
+        {
+          "name": "신의상 공개",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%8B%A0%EC%9D%98%EC%83%81%20%EA%B3%B5%EA%B0%9C"
+        },
+        {
+          "name": "무슨 파트",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EB%AC%B4%EC%8A%A8%20%ED%8C%8C%ED%8A%B8"
+        },
+        {
+          "name": "스코시즘",
+          "tweet_count": 8134,
+          "url": "https://x.com/search?q=%EC%8A%A4%EC%BD%94%EC%8B%9C%EC%A6%98"
+        },
+        {
+          "name": "콜라보 캐릭터",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%BA%90%EB%A6%AD%ED%84%B0"
+        },
+        {
+          "name": "스타레일 캐릭터",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC%20%EC%BA%90%EB%A6%AD%ED%84%B0"
+        },
+        {
+          "name": "워들 3544",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%9B%8C%EB%93%A4%203544"
+        }
+      ]
+    },
+    "philippines": {
+      "woeid": 23424934,
+      "name": "Philippines",
+      "country_code": "PH",
+      "trends": [
+        {
+          "name": "JEOLEE OR NO ONE",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=JEOLEE%20OR%20NO%20ONE",
+          "samples": [
+            {
+              "id": "2115829522218287425",
+              "text": "jeolee or no one!💕 https://t.co/2pNIQKuJvZ",
+              "url": "https://x.com/private_acnt/status/2115829522218287425",
+              "lang": "en",
+              "like_count": 1
+            },
+            {
+              "id": "2126620601632862638",
+              "text": "JEOLEE OR NO ONE\nJEOLEE OR NO ONE\nJEOLEE OR NO ONE \nJEOLEE OR NO ONE",
+              "url": "https://x.com/juliauqox/status/2126620601632862638",
+              "lang": "en",
+              "like_count": 1
+            }
+          ]
+        },
+        {
+          "name": "#ABSCBNWithJeolee",
+          "tweet_count": 19971,
+          "url": "https://x.com/search?q=%23ABSCBNWithJeolee",
+          "samples": [
+            {
+              "id": "2126624579858952466",
+              "text": "#ABSCBNWithJeolee #WeWantPBBLivestreamBack #NoLivestreamNoVote https://t.co/zXotArWjkd",
+              "url": "https://x.com/azyzaeia/status/2126624579858952466",
+              "lang": null,
+              "like_count": 0
+            },
+            {
+              "id": "2126632117572641155",
+              "text": "JEOLEE OR NO ONE\n#ABSCBNWithJeolee\n#WeWantPBBLiveStreamBack https://t.co/qwhwWGeoCC",
+              "url": "https://x.com/tartol_/status/2126632117572641155",
+              "lang": null,
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "#CUPIDSwithABSCBN",
+          "tweet_count": 5345,
+          "url": "https://x.com/search?q=%23CUPIDSwithABSCBN"
+        },
+        {
+          "name": "#PVL2026",
+          "tweet_count": 3164,
+          "url": "https://x.com/search?q=%23PVL2026"
+        },
+        {
+          "name": "#WeWantPBBLiveStreamBack",
+          "tweet_count": 65118,
+          "url": "https://x.com/search?q=%23WeWantPBBLiveStreamBack"
+        },
+        {
+          "name": "ALABuy WITH THE GENG",
+          "tweet_count": 3393,
+          "url": "https://x.com/search?q=ALABuy%20WITH%20THE%20GENG"
+        },
+        {
+          "name": "WRTEN BY LAGUNA",
+          "tweet_count": 1697,
+          "url": "https://x.com/search?q=WRTEN%20BY%20LAGUNA"
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "TIPRACHALUNAR LUV POWER 14",
+          "tweet_count": 153281,
+          "url": "https://x.com/search?q=TIPRACHALUNAR%20LUV%20POWER%2014"
+        },
+        {
+          "name": "CAPRICE MALLSHOWing CAVITE",
+          "tweet_count": 10162,
+          "url": "https://x.com/search?q=CAPRICE%20MALLSHOWing%20CAVITE"
+        },
+        {
+          "name": "MCDO BETTER PBB",
+          "tweet_count": 33231,
+          "url": "https://x.com/search?q=MCDO%20BETTER%20PBB"
+        },
+        {
+          "name": "RASHEA ALAB SELLING",
+          "tweet_count": 3067,
+          "url": "https://x.com/search?q=RASHEA%20ALAB%20SELLING"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "MILKLOVE MUVMUV FUNTASTIC",
+          "tweet_count": 93064,
+          "url": "https://x.com/search?q=MILKLOVE%20MUVMUV%20FUNTASTIC"
+        },
+        {
+          "name": "EARLY X MAS WITH TEETEEPOR",
+          "tweet_count": 79170,
+          "url": "https://x.com/search?q=EARLY%20X%20MAS%20WITH%20TEETEEPOR"
+        },
+        {
+          "name": "Creamline",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Creamline"
+        },
+        {
+          "name": "LINGORM BORN TO FLY FANCON",
+          "tweet_count": 285163,
+          "url": "https://x.com/search?q=LINGORM%20BORN%20TO%20FLY%20FANCON"
+        },
+        {
+          "name": "WELCOME TO CAVITE HEATH",
+          "tweet_count": 10424,
+          "url": "https://x.com/search?q=WELCOME%20TO%20CAVITE%20HEATH"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        }
+      ]
+    },
+    "indonesia": {
+      "woeid": 23424846,
+      "name": "Indonesia",
+      "country_code": "ID",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "DEWTEE RENJIN CHEERS",
+          "tweet_count": 258439,
+          "url": "https://x.com/search?q=DEWTEE%20RENJIN%20CHEERS",
+          "samples": [
+            {
+              "id": "2126289283359400196",
+              "text": "“DEWTEE RENJIN CHEERS” akhirnya tahun ini keywordnya 3 nama sekaligus aaaa nangis terharu😭 https://t.co/22BRUYqqGN",
+              "url": "https://x.com/teevithe/status/2126289283359400196",
+              "lang": null,
+              "like_count": 2400
+            },
+            {
+              "id": "2126464799785865379",
+              "text": "𝐆𝐄𝐓 𝐑𝐄𝐀𝐃𝐘 𝐓𝐎 𝐔𝐍𝐕𝐈𝐄𝐋 𝐓𝐇𝐄 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐒𝐇𝐎𝐖𝐃𝐎𝐖𝐍\n\nGMMTV STARLYMPICS 2026 | Impact Arena\n🗓 28.11.2026\n🕒 2:00PM (TH) | 3:00PM (PH) \n\n🗝 DEWTEE RENJIN CHEERS\n#️⃣ GMMTVStarlympics2026\n\n@vitheepanich @dew_jsu #RE…",
+              "url": "https://x.com/dtsecretarea_ph/status/2126464799785865379",
+              "lang": null,
+              "like_count": 882
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "GO GO JOSSGAWIN GUINZLY",
+          "tweet_count": 182379,
+          "url": "https://x.com/search?q=GO%20GO%20JOSSGAWIN%20GUINZLY"
+        },
+        {
+          "name": "SKYNANI SMYLENEONA FAMTASTIC",
+          "tweet_count": 250548,
+          "url": "https://x.com/search?q=SKYNANI%20SMYLENEONA%20FAMTASTIC"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "GEMINIFOURTH KEEP FIGHTING",
+          "tweet_count": 251928,
+          "url": "https://x.com/search?q=GEMINIFOURTH%20KEEP%20FIGHTING"
+        },
+        {
+          "name": "JSCEAN GO ON STP2026",
+          "tweet_count": 169193,
+          "url": "https://x.com/search?q=JSCEAN%20GO%20ON%20STP2026"
+        },
+        {
+          "name": "#JKT48Gen2Homecoming",
+          "tweet_count": 8414,
+          "url": "https://x.com/search?q=%23JKT48Gen2Homecoming"
+        },
+        {
+          "name": "ANTHONY KRIT LETS PLAY",
+          "tweet_count": 6409,
+          "url": "https://x.com/search?q=ANTHONY%20KRIT%20LETS%20PLAY"
+        },
+        {
+          "name": "TIPRACHALUNAR LUV POWER 14",
+          "tweet_count": 153281,
+          "url": "https://x.com/search?q=TIPRACHALUNAR%20LUV%20POWER%2014"
+        },
+        {
+          "name": "#TimelessJARINYAxTTP",
+          "tweet_count": 71987,
+          "url": "https://x.com/search?q=%23TimelessJARINYAxTTP"
+        },
+        {
+          "name": "#starlympicgmmtv2026",
+          "tweet_count": 16694,
+          "url": "https://x.com/search?q=%23starlympicgmmtv2026"
+        },
+        {
+          "name": "#BlibliClickJisoo",
+          "tweet_count": 6575,
+          "url": "https://x.com/search?q=%23BlibliClickJisoo"
+        },
+        {
+          "name": "EARLY X MAS WITH TEETEEPOR",
+          "tweet_count": 79170,
+          "url": "https://x.com/search?q=EARLY%20X%20MAS%20WITH%20TEETEEPOR"
+        },
+        {
+          "name": "TAYNEW POLCASAN ON FIRE",
+          "tweet_count": 71461,
+          "url": "https://x.com/search?q=TAYNEW%20POLCASAN%20ON%20FIRE"
+        },
+        {
+          "name": "JISOO CLICK JAKARTA",
+          "tweet_count": 6162,
+          "url": "https://x.com/search?q=JISOO%20CLICK%20JAKARTA"
+        },
+        {
+          "name": "MIES CHEER JUNIORMARK JUMMO",
+          "tweet_count": 184745,
+          "url": "https://x.com/search?q=MIES%20CHEER%20JUNIORMARK%20JUMMO"
+        }
+      ]
+    },
+    "malaysia": {
+      "woeid": 23424901,
+      "name": "Malaysia",
+      "country_code": "MY",
+      "trends": [
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+          "samples": [
+            {
+              "id": "2116026564349669420",
+              "text": "เขียนไปยาวมาก ขอให้ไดดดด้ ขอเป็นผู้ถูกเลือกให้สมหวัง จะไปหาลูกๆ พลีสส 🥹🤍🩷\n#MEDIHEALแจกบัตรGMMTVSTARLYMPICS2026 #GMMTVSTARLYMPICS2026 https://t.co/cuP3zYahjd https://t.co/pxjP7i2CJE",
+              "url": "https://x.com/itfeelstory/status/2116026564349669420",
+              "lang": "th",
+              "like_count": 19
+            },
+            {
+              "id": "2116372633662923247",
+              "text": "💜 GMMTV STARLYMPICS 2026 — TICKET RESALE 🇹🇭\n\n🎟️ SN ZONE\n📍 ROW B / D\n💰 ฿12,000\n\n✓ Deposit accepted\n📩 DM TO BUY!\n\n#GMMTVStarlympics2026 #GMMTV #WTS #ปล่อยบัตร #TicketSale #GMMTVSTARLYMPICS2026",
+              "url": "https://x.com/meechbig620/status/2116372633662923247",
+              "lang": "en",
+              "like_count": 0
+            }
+          ]
+        },
+        {
+          "name": "PERTHSANTA DOMIIA FAMIGNITE",
+          "tweet_count": 440159,
+          "url": "https://x.com/search?q=PERTHSANTA%20DOMIIA%20FAMIGNITE",
+          "samples": [
+            {
+              "id": "2126285098748346694",
+              "text": "🔔 28 November 2026 🔔\n#PerthTanaponSchedule & N'Santa & #DOMIIA\n#PerthSanta #PerthTanapon #Santapp\n\nGMMTV STARLYMPICS 2026\n⏰ : 14.00 น. | 02.00 PM (GMT+7) \n📍 : IMPACT Arena, Muang Thong Thani\n\nStart t…",
+              "url": "https://x.com/PerthOfficialTH/status/2126285098748346694",
+              "lang": "en",
+              "like_count": 1087
+            },
+            {
+              "id": "2126465144964444375",
+              "text": "MATCH DAY 🏀⚽🏆🏅\n\nGMMTV STARLYMPICS 2026\n\n🗓 : 28.11.2026\n🔑 : PERTHSANTA DOMIIA FAMIGNITE\n#️⃣ : GMMTVStarlympics2026\n\n⏰ : 03:00 PM 🇵🇭\n📍 : IMPACT Arena, Muang Thong Thani\n\nStart trend \n⏰: 02:00 PM 🇵🇭 \n\n#…",
+              "url": "https://x.com/AllAboutPerthPH/status/2126465144964444375",
+              "lang": "en",
+              "like_count": 63
+            }
+          ]
+        },
+        {
+          "name": "WILLIAMEST WESLEY RACE ON",
+          "tweet_count": 344841,
+          "url": "https://x.com/search?q=WILLIAMEST%20WESLEY%20RACE%20ON"
+        },
+        {
+          "name": "PPP FAMILY FIGHTING",
+          "tweet_count": 400669,
+          "url": "https://x.com/search?q=PPP%20FAMILY%20FIGHTING"
+        },
+        {
+          "name": "GO GO JOSSGAWIN GUINZLY",
+          "tweet_count": 182379,
+          "url": "https://x.com/search?q=GO%20GO%20JOSSGAWIN%20GUINZLY"
+        },
+        {
+          "name": "JOONG DUNK JAIDEE SPORTS DAY",
+          "tweet_count": 319487,
+          "url": "https://x.com/search?q=JOONG%20DUNK%20JAIDEE%20SPORTS%20DAY"
+        },
+        {
+          "name": "TIPRACHALUNAR LUV POWER 14",
+          "tweet_count": 153281,
+          "url": "https://x.com/search?q=TIPRACHALUNAR%20LUV%20POWER%2014"
+        },
+        {
+          "name": "#LingOrm1stFanconInMacao",
+          "tweet_count": 266907,
+          "url": "https://x.com/search?q=%23LingOrm1stFanconInMacao"
+        },
+        {
+          "name": "GEMINIFOURTH KEEP FIGHTING",
+          "tweet_count": 251928,
+          "url": "https://x.com/search?q=GEMINIFOURTH%20KEEP%20FIGHTING"
+        },
+        {
+          "name": "DEWTEE RENJIN CHEERS",
+          "tweet_count": 258439,
+          "url": "https://x.com/search?q=DEWTEE%20RENJIN%20CHEERS"
+        },
+        {
+          "name": "MIES CHEER JUNIORMARK JUMMO",
+          "tweet_count": 174564,
+          "url": "https://x.com/search?q=MIES%20CHEER%20JUNIORMARK%20JUMMO"
+        },
+        {
+          "name": "#TimelessJARINYAxTTP",
+          "tweet_count": 71987,
+          "url": "https://x.com/search?q=%23TimelessJARINYAxTTP"
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 962443,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "#SweetBitesMeetCopterBank",
+          "tweet_count": 221656,
+          "url": "https://x.com/search?q=%23SweetBitesMeetCopterBank"
+        },
+        {
+          "name": "FORCEBOOK MAFOX 9FB12 SUZA",
+          "tweet_count": 150906,
+          "url": "https://x.com/search?q=FORCEBOOK%20MAFOX%209FB12%20SUZA"
+        },
+        {
+          "name": "EARLY X MAS WITH TEETEEPOR",
+          "tweet_count": 79170,
+          "url": "https://x.com/search?q=EARLY%20X%20MAS%20WITH%20TEETEEPOR"
+        },
+        {
+          "name": "JJJFAM EAGLE POWER",
+          "tweet_count": 127532,
+          "url": "https://x.com/search?q=JJJFAM%20EAGLE%20POWER"
+        },
+        {
+          "name": "TAYNEW POLCASAN ON FIRE",
+          "tweet_count": 67897,
+          "url": "https://x.com/search?q=TAYNEW%20POLCASAN%20ON%20FIRE"
+        },
+        {
+          "name": "#LoversAndGangstersEP5",
+          "tweet_count": 233343,
+          "url": "https://x.com/search?q=%23LoversAndGangstersEP5"
+        },
+        {
+          "name": "FORCEBOOK LAG EP5",
+          "tweet_count": 91720,
+          "url": "https://x.com/search?q=FORCEBOOK%20LAG%20EP5"
+        }
+      ]
+    },
+    "australia": {
+      "woeid": 23424748,
+      "name": "Australia",
+      "country_code": "AU",
+      "trends": [
+        {
+          "name": "Labor",
+          "tweet_count": 51883,
+          "url": "https://x.com/search?q=Labor",
+          "samples": [
+            {
+              "id": "2116710418202738729",
+              "text": "I SHALL NOT LABOR IN VAIN 🙏\nI SHALL NOT LABOR IN VAIN 🙏\nI SHALL NOT LABOR IN VAIN 🙏\nI SHALL NOT LABOR IN VAIN 🙏\nI SHALL NOT LABOR IN VAIN 🙏",
+              "url": "https://x.com/princekezzy/status/2116710418202738729",
+              "lang": null,
+              "like_count": 39
+            },
+            {
+              "id": "2116754033897820649",
+              "text": "@aus_fella She is an adult female human (woman). Let’s look at who she is succeeding in the Leader stakes:-\nDr. Carman Lawrence, Labor WA. - Booted\nJoan Kirner, Labor VIC. - Booted\nJulia Gillard, Lab…",
+              "url": "https://x.com/john430729/status/2116754033897820649",
+              "lang": null,
+              "like_count": 5
+            }
+          ]
+        },
+        {
+          "name": "#VicVotes26",
+          "tweet_count": 2190,
+          "url": "https://x.com/search?q=%23VicVotes26",
+          "samples": [
+            {
+              "id": "2117488463226511585",
+              "text": "Victorian election: One Nation exploits social anger to advance big business agenda \n#vicvotes   #vicvotes26   #Auspol2026 \nhttps://t.co/BV9osOqgKf",
+              "url": "https://x.com/ellenwells23/status/2117488463226511585",
+              "lang": "en",
+              "like_count": 5
+            },
+            {
+              "id": "2117493693406212378",
+              "text": "Australia: Oppose union sellout at University of Melbourne\n#vicpol   #vicvotes  #vicvotes26\n https://t.co/vfPOyeNTjo",
+              "url": "https://x.com/ellenwells23/status/2117493693406212378",
+              "lang": "en",
+              "like_count": 4
+            }
+          ]
+        },
+        {
+          "name": "Ben Carroll",
+          "tweet_count": 2515,
+          "url": "https://x.com/search?q=Ben%20Carroll"
+        },
+        {
+          "name": "One Nation",
+          "tweet_count": 27133,
+          "url": "https://x.com/search?q=One%20Nation"
+        },
+        {
+          "name": "#VicElection2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23VicElection2026"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "Jess Wilson",
+          "tweet_count": 6087,
+          "url": "https://x.com/search?q=Jess%20Wilson"
+        },
+        {
+          "name": "Greens",
+          "tweet_count": 17282,
+          "url": "https://x.com/search?q=Greens"
+        },
+        {
+          "name": "Libs",
+          "tweet_count": 10079,
+          "url": "https://x.com/search?q=Libs"
+        },
+        {
+          "name": "#AUSvCOL",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23AUSvCOL"
+        },
+        {
+          "name": "Bill Shorten",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Bill%20Shorten"
+        },
+        {
+          "name": "Premier",
+          "tweet_count": 103364,
+          "url": "https://x.com/search?q=Premier"
+        },
+        {
+          "name": "Karvelas",
+          "tweet_count": 1012,
+          "url": "https://x.com/search?q=Karvelas"
+        },
+        {
+          "name": "Speers",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Speers"
+        },
+        {
+          "name": "Joan Kirner",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Joan%20Kirner"
+        },
+        {
+          "name": "Liberals",
+          "tweet_count": 42654,
+          "url": "https://x.com/search?q=Liberals"
+        },
+        {
+          "name": "#vicpol",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23vicpol"
+        },
+        {
+          "name": "Niddrie",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Niddrie"
+        },
+        {
+          "name": "Warren Pickering",
+          "tweet_count": 1016,
+          "url": "https://x.com/search?q=Warren%20Pickering"
+        },
+        {
+          "name": "Coalition",
+          "tweet_count": 19007,
+          "url": "https://x.com/search?q=Coalition"
+        }
+      ]
+    },
+    "new_zealand": {
+      "woeid": 23424916,
+      "name": "New Zealand",
+      "country_code": "NZ",
+      "trends": [
+        {
+          "name": "Winston",
+          "tweet_count": 13934,
+          "url": "https://x.com/search?q=Winston",
+          "samples": [
+            {
+              "id": "2120352075926421520",
+              "text": "@kaiviti_cam Winston is way way ahead of Luxon. Winston will do what Winston always does, wait until after 27 Nov. He may not even go to Wellington until then, why should he.",
+              "url": "https://x.com/BruceHick220152/status/2120352075926421520",
+              "lang": "en",
+              "like_count": 20
+            },
+            {
+              "id": "2119950790773072336",
+              "text": "@Patrickmiller86 What are you going on about? They went and got JJ because Winston sucks. They started JJ over Winston because Winston sucks. One drive doesn’t say anything about Winston that we don’…",
+              "url": "https://x.com/miasorety/status/2119950790773072336",
+              "lang": "en",
+              "like_count": 4
+            }
+          ]
+        },
+        {
+          "name": "Luxon",
+          "tweet_count": 1628,
+          "url": "https://x.com/search?q=Luxon",
+          "samples": [
+            {
+              "id": "2125311496825843739",
+              "text": "@jumbypassmore @pleomorph55 @chrisluxonmp Options..\n1. Call another election - Luxon is toast\n2. Grease up to TOP proving he's a LIAR  - Luxon is toast\n3. Left bloc scrapes in (10 parameters have to…",
+              "url": "https://x.com/RandomKiwiUS/status/2125311496825843739",
+              "lang": null,
+              "like_count": 7
+            },
+            {
+              "id": "2121808440809099687",
+              "text": "@warwick512 Luxon: \"don't split your vote, 2 ticks national\"\nAlso Luxon: \"I've filed a complaint against Harry Mowbrays 'split your vote' website\"\nAlso, Also Luxon: \"I'm unhappy that people split the…",
+              "url": "https://x.com/Willy_drips/status/2121808440809099687",
+              "lang": null,
+              "like_count": 4
+            }
+          ]
+        },
+        {
+          "name": "Wong",
+          "tweet_count": 31523,
+          "url": "https://x.com/search?q=Wong"
+        },
+        {
+          "name": "Opportunity",
+          "tweet_count": 94855,
+          "url": "https://x.com/search?q=Opportunity"
+        },
+        {
+          "name": "Labour",
+          "tweet_count": 64231,
+          "url": "https://x.com/search?q=Labour"
+        },
+        {
+          "name": "#GMMTVStarlympics2026",
+          "tweet_count": 4789784,
+          "url": "https://x.com/search?q=%23GMMTVStarlympics2026"
+        },
+        {
+          "name": "Victoria",
+          "tweet_count": 122905,
+          "url": "https://x.com/search?q=Victoria"
+        },
+        {
+          "name": "Thanksgiving",
+          "tweet_count": 958601,
+          "url": "https://x.com/search?q=Thanksgiving"
+        },
+        {
+          "name": "Hipkins",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Hipkins"
+        },
+        {
+          "name": "Julia Filippo",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Julia%20Filippo"
+        },
+        {
+          "name": "Winnie",
+          "tweet_count": 14401,
+          "url": "https://x.com/search?q=Winnie"
+        },
+        {
+          "name": "#sdws",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23sdws"
+        },
+        {
+          "name": "Foreign Minister",
+          "tweet_count": 11745,
+          "url": "https://x.com/search?q=Foreign%20Minister"
+        },
+        {
+          "name": "Costa Rica",
+          "tweet_count": 83280,
+          "url": "https://x.com/search?q=Costa%20Rica"
+        },
+        {
+          "name": "NZ First",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=NZ%20First"
+        },
+        {
+          "name": "Lakers",
+          "tweet_count": 43145,
+          "url": "https://x.com/search?q=Lakers"
+        },
+        {
+          "name": "Luka",
+          "tweet_count": 82611,
+          "url": "https://x.com/search?q=Luka"
+        },
+        {
+          "name": "Nats",
+          "tweet_count": 3762,
+          "url": "https://x.com/search?q=Nats"
+        },
+        {
+          "name": "ron mark",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=ron%20mark"
+        },
+        {
+          "name": "Wairarapa",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Wairarapa"
+        }
+      ]
+    }
+  }
+}

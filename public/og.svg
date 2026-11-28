@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#e7d3a4"/>
+  <rect x="40" y="36" width="1120" height="558" fill="#f4e6c6" stroke="#2a2118" stroke-width="3"/>
+  <text x="80" y="150" font-family="Georgia, serif" font-size="92" fill="#8c2f2a">X Tale</text>
+  <text x="84" y="210" font-family="Georgia, serif" font-size="32" fill="#24180f">A storybook atlas of fairy-tale correspondents</text>
+  <text x="84" y="280" font-family="Georgia, serif" font-size="26" fill="#4a3828">They stand on the lands of their tales and report what people there are posting.</text>
+  <text x="84" y="520" font-family="Georgia, serif" font-size="24" fill="#4a3828">Vania Sazonov</text>
+</svg>

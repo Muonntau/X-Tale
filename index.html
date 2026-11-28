@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#e7d3a4" />
+    <title>X Tale — a storybook atlas</title>
+    <meta
+      name="description"
+      content="Fairy-tale characters stand on a map of the Earth and report, in their own voices, what their regions are posting on X. An atlas by Vania Sazonov."
+    />
+    <meta property="og:title" content="X Tale" />
+    <meta
+      property="og:description"
+      content="A storybook atlas of fairy-tale correspondents, reporting from the lands of their tales."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://muonntau.github.io/X-Tale/" />
+    <meta property="og:image" content="https://muonntau.github.io/X-Tale/og.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#btn-chronicle">Skip to the chronicle</a>
+    <div id="stage">
+      <canvas id="map" aria-hidden="true"></canvas>
+      <div id="figures"></div>
+    </div>
+    <header id="hud">
+      <div class="brand">
+        <p class="eyebrow">A storybook atlas</p>
+        <h1>X Tale</h1>
+        <p id="status" class="status" aria-live="polite">Opening the atlas</p>
+      </div>
+      <p id="sample-banner" class="banner" hidden>
+        Sample atlas — these names are placeholders, not live posts from X.
+      </p>
+      <nav class="tools" aria-label="Atlas tools">
+        <button type="button" id="btn-chronicle" aria-pressed="false">Chronicle</button>
+        <button type="button" id="btn-cast" aria-pressed="false">Cast</button>
+        <button type="button" id="btn-focus" aria-pressed="false">Focus</button>
+        <button type="button" id="btn-music" aria-pressed="false">Music</button>
+        <button type="button" id="btn-motion" aria-pressed="false">Motion</button>
+        <button type="button" id="btn-about" aria-pressed="false">About</button>
+        <button type="button" id="btn-zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="btn-zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="btn-fit">Fit</button>
+      </nav>
+    </header>
+    <div id="rose" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="54" fill="#f4e6c6" stroke="#2a2118" stroke-width="2" />
+        <circle cx="60" cy="60" r="40" fill="none" stroke="#a67c3d" stroke-width="1.2" />
+        <path d="M60 10 L68 48 L60 42 L52 48 Z" fill="#8c2f2a" />
+        <path d="M60 110 L52 72 L60 78 L68 72 Z" fill="#2a2118" />
+        <path d="M10 60 L48 52 L42 60 L48 68 Z" fill="#2a2118" />
+        <path d="M110 60 L72 68 L78 60 L72 52 Z" fill="#2a2118" />
+        <circle cx="60" cy="60" r="4" fill="#a67c3d" />
+        <text x="60" y="24" text-anchor="middle" font-size="11" fill="#8c2f2a" font-family="Georgia, serif">N</text>
+        <text x="60" y="108" text-anchor="middle" font-size="11" fill="#2a2118" font-family="Georgia, serif">S</text>
+        <text x="18" y="64" text-anchor="middle" font-size="11" fill="#2a2118" font-family="Georgia, serif">W</text>
+        <text x="102" y="64" text-anchor="middle" font-size="11" fill="#2a2118" font-family="Georgia, serif">E</text>
+      </svg>
+    </div>
+    <aside id="chronicle" class="panel" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">The living margin</p>
+          <h2 id="chronicle-title">Chronicle</h2>
+        </div>
+        <button type="button" id="chronicle-close" aria-label="Close panel">×</button>
+      </div>
+      <div class="tabs" role="tablist">
+        <button type="button" id="tab-chronicle" role="tab" aria-selected="true">Chronicle</button>
+        <button type="button" id="tab-cast" role="tab" aria-selected="false">Cast</button>
+      </div>
+      <div class="filters">
+        <label>Region <select id="filter-region" aria-label="Filter by region"></select></label>
+        <label>Correspondent <select id="filter-character" aria-label="Filter by character"></select></label>
+        <input id="filter-search" type="search" placeholder="Search the dispatches" aria-label="Search dispatches" />
+      </div>
+      <div id="chronicle-list" class="feed"></div>
+      <div id="cast-list" class="cast" hidden></div>
+    </aside>
+    <article id="card" class="panel card" hidden role="dialog" aria-modal="true" aria-labelledby="card-name">
+      <div class="panel-head">
+        <div>
+          <p id="card-culture" class="eyebrow"></p>
+          <h2 id="card-name"></h2>
+        </div>
+        <button type="button" id="card-close" aria-label="Close the story">×</button>
+      </div>
+      <div id="card-portrait"></div>
+      <p id="card-tales" class="tales"></p>
+      <p id="card-summary" class="summary"></p>
+      <p id="card-manner" class="manner"></p>
+      <p id="card-care" class="care" hidden></p>
+      <h3>Tonight’s dispatch</h3>
+      <div id="card-dispatch"></div>
+      <p class="card-actions">
+        <button type="button" id="card-focus">Show on the map</button>
+      </p>
+    </article>
+    <article id="about" class="panel" hidden role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Colophon</p>
+          <h2 id="about-title">About the atlas</h2>
+        </div>
+        <button type="button" id="about-close" aria-label="Close about">×</button>
+      </div>
+      <div class="about-body">
+        <p class="summary"><span class="drop">X</span> Tale is a storybook atlas. Fairy-tale and folk-tale characters stand on the lands of their stories and, in character, report what people there are posting on X.</p>
+        <p>It is made by Vania Sazonov (<a href="https://github.com/Muonntau">GitHub @Muonntau</a>, <a href="https://x.com/VaniaSazonov">X @VaniaSazonov</a>), a sibling to <a href="https://muonntau.github.io/X-Mythic/">X-Mythic</a>. The browser never sees an API token. A scheduled action writes <code>public/data/tales.json</code>, and this page reads that file.</p>
+        <p id="about-counts"></p>
+        <p>The characters are real figures from published fairy tales, folktales, fables, and legends. Sacred and restricted tellings are not used. Where a story belongs to many peoples, the card says so.</p>
+        <h3>Keys</h3>
+        <ul class="keys">
+          <li><kbd>Drag</kbd> pans the map. A short click does not.</li>
+          <li><kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>0</kbd> fits the world, arrows pan.</li>
+          <li><kbd>C</kbd> chronicle, <kbd>G</kbd> cast, <kbd>F</kbd> focus tour, <kbd>M</kbd> music, <kbd>N</kbd> motion, <kbd>A</kbd> about, <kbd>Esc</kbd> closes.</li>
+        </ul>
+        <p class="credit">Coastlines are Natural Earth via <code>world-atlas</code>. IM Fell English, Cinzel Decorative, and Cormorant Garamond are used under the SIL Open Font License. The drawings, the music-box phrase, and the voices are original to this atlas.</p>
+      </div>
+    </article>
+    <div id="loader">
+      <div class="book" aria-hidden="true">
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+        <div class="cover">
+          <p class="eyebrow">An atlas of living tales</p>
+          <p class="cover-title">X Tale</p>
+          <p>Vania Sazonov</p>
+        </div>
+      </div>
+      <p class="loading-label">Opening the atlas…</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <noscript><p class="noscript">X Tale needs JavaScript to open the atlas.</p></noscript>
+  </body>
+</html>
