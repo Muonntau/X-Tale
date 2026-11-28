@@ -383,6 +383,7 @@ function renderFeed(): void {
     block.append(title, text, meta);
     chronicleList.append(block);
   }
+  window.requestAnimationFrame(() => refreshScrollFade(chronicle));
 }
 
 function renderCast(): void {
@@ -405,6 +406,7 @@ function renderCast(): void {
     button.addEventListener('click', () => openCard(character.id));
     castList.append(button);
   }
+  window.requestAnimationFrame(() => refreshScrollFade(chronicle));
 }
 
 function fillFilters(): void {
@@ -452,6 +454,7 @@ function showTab(tab: 'chronicle' | 'cast'): void {
   document.querySelector('#btn-cast')?.setAttribute('aria-pressed', String(tab === 'cast'));
   if (tab === 'cast') renderCast();
   else renderFeed();
+  window.requestAnimationFrame(() => refreshScrollFade(chronicle));
 }
 
 function openChronicle(tab: 'chronicle' | 'cast' = panelTab): void {
@@ -516,7 +519,12 @@ function openCard(id: string): void {
   }
   card.hidden = false;
   card.dataset.character = id;
-  document.querySelector<HTMLElement>('#card-close')?.focus();
+  const body = document.querySelector<HTMLElement>('#card-body');
+  if (body) {
+    body.scrollTop = 0;
+    body.focus();
+  }
+  window.requestAnimationFrame(() => refreshScrollFade(card));
 }
 
 function closeCard(): void {
@@ -531,6 +539,7 @@ function openAbout(): void {
     counts.textContent = `${CHARACTERS.length} correspondents stand in ${REGIONS.length} regions, on every inhabited continent.`;
   }
   document.querySelector('#btn-about')?.setAttribute('aria-pressed', 'true');
+  window.requestAnimationFrame(() => refreshScrollFade(about));
 }
 
 function closeAbout(): void {
@@ -664,8 +673,60 @@ function endPointer(event: PointerEvent): void {
 window.addEventListener('pointerup', endPointer);
 window.addEventListener('pointercancel', endPointer);
 
+function panelScroller(panel: HTMLElement): HTMLElement | null {
+  return panel.querySelector<HTMLElement>('.panel-scroll:not([hidden])');
+}
+
+function refreshScrollFade(panel: HTMLElement): void {
+  const scroller = panelScroller(panel);
+  if (!scroller) {
+    panel.classList.remove('has-more');
+    return;
+  }
+  const more = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight > 12;
+  panel.classList.toggle('has-more', more);
+}
+
+function bindPanelScroll(panel: HTMLElement): void {
+  panel.addEventListener('wheel', (event) => {
+    event.stopPropagation();
+    const scroller = panelScroller(panel);
+    if (!scroller) return;
+    if (event.target instanceof Node && scroller.contains(event.target)) return;
+    scroller.scrollTop += event.deltaY;
+    event.preventDefault();
+  }, { passive: false });
+  panel.addEventListener('touchmove', (event) => {
+    event.stopPropagation();
+  }, { passive: true });
+  panel.addEventListener('pointerdown', (event) => {
+    event.stopPropagation();
+  });
+  panel.addEventListener('scroll', (event) => {
+    const scroller = event.target;
+    if (scroller instanceof HTMLElement && scroller.classList.contains('panel-scroll')) refreshScrollFade(panel);
+  }, true);
+}
+
+function scrollPanelByKey(scroller: HTMLElement, key: string): boolean {
+  const page = Math.max(80, Math.round(scroller.clientHeight * 0.85));
+  if (key === 'ArrowDown') scroller.scrollTop += 56;
+  else if (key === 'ArrowUp') scroller.scrollTop -= 56;
+  else if (key === 'PageDown') scroller.scrollTop += page;
+  else if (key === 'PageUp') scroller.scrollTop -= page;
+  else if (key === 'Home') scroller.scrollTop = 0;
+  else if (key === 'End') scroller.scrollTop = scroller.scrollHeight;
+  else return false;
+  return true;
+}
+
+bindPanelScroll(card);
+bindPanelScroll(chronicle);
+bindPanelScroll(about);
+
 canvas.addEventListener('wheel', (event) => {
   if (event.target !== canvas) return;
+  if (event.composedPath().some((node) => node instanceof Element && node.classList.contains('panel'))) return;
   event.preventDefault();
   const point = localPoint(event);
   atlas.zoomAt(point.x, point.y, event.deltaY < 0 ? 1.12 : 1 / 1.12);
@@ -728,6 +789,15 @@ filterSearch.addEventListener('input', () => {
 window.addEventListener('keydown', (event) => {
   const target = event.target;
   if (target instanceof HTMLInputElement || target instanceof HTMLSelectElement || target instanceof HTMLTextAreaElement) return;
+  if (target instanceof Element) {
+    const panel = target.closest<HTMLElement>('.panel');
+    const scroller = panel ? panelScroller(panel) : null;
+    if (scroller && scrollPanelByKey(scroller, event.key)) {
+      event.preventDefault();
+      event.stopPropagation();
+      return;
+    }
+  }
   const step = 48 / atlas.camera.s;
   if (event.key === 'ArrowLeft') atlas.camera.cx -= step;
   else if (event.key === 'ArrowRight') atlas.camera.cx += step;

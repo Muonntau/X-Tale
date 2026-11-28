@@ -223,16 +223,19 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   top: 5.6rem;
   bottom: 1rem;
   width: min(var(--panel), calc(100vw - 1.5rem));
+  max-height: min(85vh, calc(100vh - 6.2rem));
+  max-height: min(85dvh, calc(100dvh - 6.2rem));
   z-index: 6;
   display: flex;
   flex-direction: column;
-  padding: 0.8rem 0.9rem 0.9rem;
+  padding: 0.8rem 0.9rem 0;
   overflow: hidden;
+  touch-action: pan-y;
 }
 #chronicle { right: 0.75rem; }
 .card { left: 0.75rem; width: min(24rem, calc(100vw - 1.5rem)); }
 #about { left: 50%; transform: translateX(-50%); width: min(36rem, calc(100vw - 1.5rem)); }
-.panel-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: flex-start; }
+.panel-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: flex-start; flex: none; position: relative; z-index: 2; padding-bottom: 0.35rem; }
 .panel-head h2 { font-size: 1.45rem; line-height: 1.1; }
 .panel-head button {
   border: 0;
@@ -241,8 +244,8 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   line-height: 1;
   padding: 0 0.2rem;
 }
-.tabs { display: flex; gap: 0.35rem; margin: 0.4rem 0; }
-.filters { display: grid; gap: 0.35rem; margin-bottom: 0.45rem; }
+.tabs { display: flex; gap: 0.35rem; margin: 0.15rem 0 0.4rem; flex: none; }
+.filters { display: grid; gap: 0.35rem; margin-bottom: 0.45rem; flex: none; }
 .filters label { display: grid; gap: 0.1rem; font-size: 0.85rem; color: var(--ink-soft); }
 .filters select, .filters input {
   width: 100%;
@@ -250,12 +253,45 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   border: 1px solid rgba(90, 60, 20, 0.3);
   padding: 0.25rem 0.4rem;
 }
-.feed, .about-body, #card-dispatch {
-  overflow: auto;
-  overscroll-behavior: contain;
-  touch-action: pan-y;
+.panel-scroll {
+  flex: 1 1 auto;
   min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  padding-bottom: 1.4rem;
+  scrollbar-width: thin;
+  scrollbar-color: #8c2f2a #efe0c0;
 }
+.panel-scroll:focus-visible {
+  outline: 2px solid var(--vermilion);
+  outline-offset: -2px;
+}
+.panel-scroll::-webkit-scrollbar { width: 10px; }
+.panel-scroll::-webkit-scrollbar-track {
+  background: rgba(166, 124, 61, 0.18);
+  border-radius: 999px;
+}
+.panel-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(#c4a574, #8c2f2a);
+  border-radius: 999px;
+  border: 2px solid #f4e6c6;
+}
+#card-dispatch { overflow: visible; }
+.scroll-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.4rem;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(244, 230, 198, 0), #f4e6c6 78%);
+  opacity: 0;
+  border-radius: 0 0 2px 2px;
+}
+.panel.has-more .scroll-fade { opacity: 1; }
 .feed { display: flex; flex-direction: column; gap: 0.55rem; padding-right: 0.2rem; }
 .dispatch {
   border-top: 1px solid rgba(90, 60, 20, 0.2);
@@ -265,7 +301,6 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .dispatch p { margin: 0.15rem 0; line-height: 1.25; }
 .dispatch .meta { color: var(--ink-soft); font-size: 0.85rem; }
 .cast {
-  overflow: auto;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr));
   gap: 0.45rem;
@@ -394,6 +429,7 @@ body[data-motion="reduce"] .cover {
     right: 0.4rem;
     width: auto;
     transform: none;
+    max-height: min(85dvh, calc(100dvh - 4.8rem));
   }
   .sprite-btn { width: 42px; height: 52px; }
   .sprite-btn .sprite { width: 78px; height: 104px; }
