@@ -1,0 +1,33 @@
+{
+  "name": "x-tale",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "X Tale — a storybook atlas where fairy-tale characters report what their regions are posting on X.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "trends": "node scripts/fetch-trends.mjs",
+    "test:trends": "node scripts/test-fetch-trends.mjs",
+    "test:input": "node scripts/test-input.mjs",
+    "shoot": "node scripts/shoot.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muonntau/X-Tale.git"
+  },
+  "dependencies": {
+    "@fontsource/cinzel-decorative": "^5.2.5",
+    "@fontsource/cormorant-garamond": "^5.2.5",
+    "@fontsource/im-fell-english": "^5.2.5"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.2.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "world-atlas": "^2.0.2"
+  }
+}
