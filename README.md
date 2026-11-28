@@ -27,6 +27,7 @@ Land is Natural Earth, via the `world-atlas` TopoJSON, drawn as watercolor washe
 | Zoom | Wheel, pinch, + / − |
 | Fit the world | Fit, or `0` |
 | Open a story card | Click a character or their scroll |
+| Read the rest of a card | Wheel, touch, or ↑ ↓ PageUp PageDown while the card, chronicle, or cast is open |
 | Chronicle | Chronicle, or `C` |
 | Cast | Cast, or `G` |
 | Tour the speaking characters | Focus, or `F` |

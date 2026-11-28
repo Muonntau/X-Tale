@@ -79,8 +79,9 @@
         <label>Correspondent <select id="filter-character" aria-label="Filter by character"></select></label>
         <input id="filter-search" type="search" placeholder="Search the dispatches" aria-label="Search dispatches" />
       </div>
-      <div id="chronicle-list" class="feed"></div>
-      <div id="cast-list" class="cast" hidden></div>
+      <div id="chronicle-list" class="feed panel-scroll" tabindex="-1"></div>
+      <div id="cast-list" class="cast panel-scroll" tabindex="-1" hidden></div>
+      <div class="scroll-fade" aria-hidden="true"></div>
     </aside>
     <article id="card" class="panel card" hidden role="dialog" aria-modal="true" aria-labelledby="card-name">
       <div class="panel-head">
@@ -90,16 +91,19 @@
         </div>
         <button type="button" id="card-close" aria-label="Close the story">×</button>
       </div>
-      <div id="card-portrait"></div>
-      <p id="card-tales" class="tales"></p>
-      <p id="card-summary" class="summary"></p>
-      <p id="card-manner" class="manner"></p>
-      <p id="card-care" class="care" hidden></p>
-      <h3>Tonight’s dispatch</h3>
-      <div id="card-dispatch"></div>
-      <p class="card-actions">
-        <button type="button" id="card-focus">Show on the map</button>
-      </p>
+      <div id="card-body" class="panel-scroll" tabindex="-1">
+        <div id="card-portrait"></div>
+        <p id="card-tales" class="tales"></p>
+        <p id="card-summary" class="summary"></p>
+        <p id="card-manner" class="manner"></p>
+        <p id="card-care" class="care" hidden></p>
+        <h3>Tonight’s dispatch</h3>
+        <div id="card-dispatch"></div>
+        <p class="card-actions">
+          <button type="button" id="card-focus">Show on the map</button>
+        </p>
+      </div>
+      <div class="scroll-fade" aria-hidden="true"></div>
     </article>
     <article id="about" class="panel" hidden role="dialog" aria-modal="true" aria-labelledby="about-title">
       <div class="panel-head">
@@ -109,7 +113,7 @@
         </div>
         <button type="button" id="about-close" aria-label="Close about">×</button>
       </div>
-      <div class="about-body">
+      <div class="about-body panel-scroll" tabindex="-1">
         <p class="summary"><span class="drop">X</span> Tale is a storybook atlas. Fairy-tale and folk-tale characters stand on the lands of their stories and, in character, report what people there are posting on X.</p>
         <p>It is made by Vania Sazonov (<a href="https://github.com/Muonntau">GitHub @Muonntau</a>, <a href="https://x.com/VaniaSazonov">X @VaniaSazonov</a>), a sibling to <a href="https://muonntau.github.io/X-Mythic/">X-Mythic</a>. The browser never sees an API token. A scheduled action writes <code>public/data/tales.json</code>, and this page reads that file.</p>
         <p id="about-counts"></p>
@@ -122,6 +126,7 @@
         </ul>
         <p class="credit">Coastlines are Natural Earth via <code>world-atlas</code>. IM Fell English, Cinzel Decorative, and Cormorant Garamond are used under the SIL Open Font License. The drawings, the music-box phrase, and the voices are original to this atlas.</p>
       </div>
+      <div class="scroll-fade" aria-hidden="true"></div>
     </article>
     <div id="loader">
       <div class="book" aria-hidden="true">
