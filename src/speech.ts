@@ -1,3 +1,4 @@
+import { CRAFT } from './data/craft';
 import type { Character, Trend, TrendKind } from './data/types';
 import { TREND_KINDS } from './data/types';
 
@@ -7,7 +8,7 @@ const DETECTORS: Array<[TrendKind, RegExp]> = [
   ['music', /song|music|concert|album|spotify|singer|\btour\b|melody|orchestra|symphony|karaoke|anthem/i],
   ['politics', /elect|vote|senate|parliament|president|minister|debate|ballot|politic|gobierno|protest|referendum|mayor|congress|election/i],
   ['tech', /\bai\b|robot|\bspace\b|nasa|quantum|cyber|software|\bgpt\b|iphone|rocket|satellite|computer|internet/i],
-  ['holiday', /christmas|easter|\beid\b|diwali|hanukkah|halloween|nowruz|carnival|festival|new year|feast|lunar/i],
+  ['holiday', /christmas|easter|\beid\b|diwali|hanukkah|halloween|nowruz|carnival|festival|new year|feast|lunar|thanksgiving|noël|navidad|natale/i],
   ['celebrity', /celebrity|famous|superstar|\bstar\b|actor|actress|red carpet/i],
 ];
 
@@ -75,28 +76,36 @@ export function composeDispatch(
   const kind = detectKind(trend.name);
   const voice = character.voice;
   const frames = voice.frames[kind]?.length ? voice.frames[kind] : voice.frames.general;
-  const frame = fill(pick(frames, salt), trend);
-  const opener = pick(voice.openers, salt >> 3);
-  const reaction = pick(voice.reactions, salt >> 5);
-  const signoff = pick(voice.signoffs, salt >> 7);
-  const shape = salt % 4;
+  const schemes = CRAFT[character.id]?.schemes ?? [];
+  const pool = schemes.length ? [...schemes, ...frames] : frames;
+  const frame = fill(pick(pool, salt), trend);
+  const opener = pick(voice.openers, salt);
+  const reaction = pick(voice.reactions, salt >> 2);
+  const signoff = pick(voice.signoffs, salt >> 4);
+  const shape = salt % 6;
   let text = frame;
-  if (shape === 0) text = `${opener} ${frame} ${signoff}`;
-  else if (shape === 1) text = `${opener} ${frame} ${reaction}`;
-  else if (shape === 2) text = `${frame} ${reaction} ${signoff}`;
-  else text = `${opener} ${reaction} ${frame}`;
+  if (shape === 0) text = `${frame} ${signoff}`;
+  else if (shape === 1) text = `${frame} ${reaction}`;
+  else if (shape === 2) text = `${opener} ${frame}`;
+  else if (shape === 3) text = `${frame} ${reaction} ${signoff}`;
+  else if (shape === 4) text = frame;
+  else text = `${opener} ${frame} ${signoff}`;
   text = text.replace(/\s{2,}/g, ' ').trim();
   if (excerpt) {
     const quote = voice.quote.replaceAll('{excerpt}', excerpt);
-    text = `${text} ${quote}`;
+    if (text.length + quote.length <= 520) text = `${text} ${quote}`;
   }
-  if (text.length > 340) {
-    text = `${text.slice(0, 337).replace(/\s+\S*$/, '')}…`;
+  if (text.length > 520) {
+    text = `${text.slice(0, 517).replace(/\s+\S*$/, '')}…`;
   }
   return text;
 }
 
 export function quietLine(character: Character, regionName: string, salt: number): string {
+  const custom = CRAFT[character.id]?.quiet ?? [];
+  if (custom.length) {
+    return custom[salt % custom.length].replaceAll('{place}', regionName);
+  }
   const opener = pick(character.voice.openers, salt);
   const signoff = pick(character.voice.signoffs, salt + 1);
   const lines = [

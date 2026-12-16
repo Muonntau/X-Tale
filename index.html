@@ -78,6 +78,7 @@
         <label>Region <select id="filter-region" aria-label="Filter by region"></select></label>
         <label>Correspondent <select id="filter-character" aria-label="Filter by character"></select></label>
         <input id="filter-search" type="search" placeholder="Search the dispatches" aria-label="Search dispatches" />
+        <label class="check"><input id="filter-kept" type="checkbox" /> Kept tales</label>
       </div>
       <div id="chronicle-list" class="feed panel-scroll" tabindex="-1"></div>
       <div id="cast-list" class="cast panel-scroll" tabindex="-1" hidden></div>
@@ -97,12 +98,28 @@
         <p id="card-summary" class="summary"></p>
         <p id="card-manner" class="manner"></p>
         <p id="card-care" class="care" hidden></p>
+        <div id="card-talk" class="talk"></div>
+        <p id="card-reply" class="reply" aria-live="polite"></p>
         <h3>Tonight’s dispatch</h3>
         <div id="card-dispatch"></div>
         <p class="card-actions">
+          <button type="button" id="card-keep">Keep this tale</button>
+          <button type="button" id="card-share">Share</button>
+          <button type="button" id="card-story">Spin a tale</button>
           <button type="button" id="card-focus">Show on the map</button>
         </p>
       </div>
+      <div class="scroll-fade" aria-hidden="true"></div>
+    </article>
+    <article id="story" class="panel" hidden role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">The narrator’s hand</p>
+          <h2 id="story-title">A tale of this day</h2>
+        </div>
+        <button type="button" id="story-close" aria-label="Close the tale">×</button>
+      </div>
+      <div id="story-body" class="panel-scroll about-body" tabindex="-1"></div>
       <div class="scroll-fade" aria-hidden="true"></div>
     </article>
     <article id="about" class="panel" hidden role="dialog" aria-modal="true" aria-labelledby="about-title">
@@ -122,7 +139,7 @@
         <ul class="keys">
           <li><kbd>Drag</kbd> pans the map. A short click does not.</li>
           <li><kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>0</kbd> fits the world, arrows pan.</li>
-          <li><kbd>C</kbd> chronicle, <kbd>G</kbd> cast, <kbd>F</kbd> focus tour, <kbd>M</kbd> music, <kbd>N</kbd> motion, <kbd>A</kbd> about, <kbd>Esc</kbd> closes.</li>
+          <li><kbd>C</kbd> chronicle, <kbd>G</kbd> cast, <kbd>F</kbd> focus tour, <kbd>M</kbd> music, <kbd>N</kbd> motion, <kbd>A</kbd> about, <kbd>K</kbd> keeps the open tale, <kbd>Esc</kbd> closes.</li>
         </ul>
         <p class="credit">Coastlines are Natural Earth via <code>world-atlas</code>. IM Fell English, Cinzel Decorative, and Cormorant Garamond are used under the SIL Open Font License. The drawings, the music-box phrase, and the voices are original to this atlas.</p>
       </div>
