@@ -40,7 +40,7 @@ await new Promise((resolve) => setTimeout(resolve, 400));
 await page.screenshot({ path: `${out}/xtale-voices-world.png` });
 
 const status = await page.$eval('#status', (el) => el.textContent || '');
-assert(/SNAPSHOT|LIVE/.test(status), `freshness missing: ${status}`);
+assert(/LIVE/.test(status), `a snapshot from this hour should read LIVE, got ${status}`);
 
 await page.click('.sprite-btn[data-id="puss-in-boots"]');
 await page.waitForFunction(() => document.querySelector('#card-name')?.textContent === 'Puss in Boots');
@@ -128,6 +128,29 @@ assert(/invent|dull|staff|cloud-message|quiet/i.test(quiet), `quiet China lost i
 assert(!franceTrends.some((name) => quiet.includes(name)), 'quiet region borrowed another country’s trend');
 const talkCount = await page.$$eval('#card-talk button', (nodes) => nodes.length);
 assert(talkCount === 0, 'quiet region offered questions about news it does not have');
+
+await page.$eval('.sprite-btn[data-id="hlakanyana"]', (el) => el.click());
+await page.waitForFunction(() => document.querySelector('#card-name')?.textContent === 'Hlakanyana');
+const southLinks = await page.$$eval('#card-dispatch a', (nodes) => nodes.map((node) => node.textContent));
+assert(southLinks.filter((name) => name === 'South Africa').length === 1, `South Africa was not de-duplicated: ${southLinks.join(' | ')}`);
+await page.click('#card-talk button');
+const southReply = await page.$eval('#card-reply', (el) => el.textContent || '');
+assert(southReply.length > 12, 'Hlakanyana did not answer');
+assert(!/\bfuck|\bshit|\bbitch/i.test(southReply), 'an answer repeated a blocked word');
+
+await page.$eval('.sprite-btn[data-id="momotaro"]', (el) => el.click());
+await page.waitForFunction(() => document.querySelector('#card-name')?.textContent === 'Momotarō');
+const japanText = await page.$eval('#card-dispatch', (el) => el.textContent || '');
+assert(/\p{Script=Hiragana}|\p{Script=Katakana}|\p{Script=Han}/u.test(japanText), `Japan’s dispatch dropped the script: ${japanText.slice(0, 180)}`);
+await page.screenshot({ path: `${out}/xtale-voices-japan.png` });
+
+await page.$eval('.sprite-btn[data-id="heungbu"]', (el) => el.click());
+await page.waitForFunction(() => document.querySelector('#card-name')?.textContent === 'Heungbu');
+const koreaText = await page.$eval('#card-dispatch', (el) => el.textContent || '');
+assert(/\p{Script=Hangul}/u.test(koreaText), `Korea’s dispatch dropped Hangul: ${koreaText.slice(0, 180)}`);
+await page.click('#card-talk button');
+const koreaReply = await page.$eval('#card-reply', (el) => el.textContent || '');
+assert(/\p{Script=Hangul}/u.test(koreaReply), `Heungbu’s answer dropped Hangul: ${koreaReply}`);
 
 const phone = await browser.newPage();
 phone.on('pageerror', (error) => errors.push(`phone pageerror: ${error.message}`));

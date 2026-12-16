@@ -22,9 +22,9 @@ import {
   weaveTale,
 } from './lore';
 import { project, StoryMap } from './map';
-import { briefExcerpt, composeDispatch, formatCount, hashString, quietLine } from './speech';
+import { briefExcerpt, composeDispatch, formatCount, hashString, isQuotable, quietLine } from './speech';
 import { SPRITES } from './sprites';
-import { ageLabel, freshness, loadTales, regionVolume, trendBucket } from './trends';
+import { ageLabel, freshness, loadTales, regionVolume, trendBucket, uniqueTrends } from './trends';
 
 declare global {
   interface Window {
@@ -109,7 +109,7 @@ function regionName(character: Character): string {
 function trendsFor(character: Character): Trend[] {
   if (!tales) return [];
   const bucket = trendBucket(tales, signalOf(character));
-  return Array.isArray(bucket?.trends) ? bucket.trends : [];
+  return uniqueTrends(bucket?.trends);
 }
 
 function volumeOf(character: Character): number {
@@ -150,7 +150,7 @@ function chooseSpeakers(): Character[] {
 function lineFor(character: Character, trend: Trend, slot: number): { text: string; excerpt?: string; excerptUrl?: string } {
   const stamp = tales?.generated_at ?? 'seed';
   const salt = hashString(`${character.id}|${trend.name}|${stamp}|${slot}`);
-  const sample = trend.samples?.find((item) => item.text && item.url);
+  const sample = trend.samples?.find((item) => item.text && item.url && isQuotable(item.text));
   const excerpt = sample ? briefExcerpt(sample.text) : '';
   const quoted = excerpt.length >= 8 ? excerpt : undefined;
   return {

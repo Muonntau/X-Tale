@@ -1,7 +1,7 @@
 import { CHARACTERS } from './data/cast';
 import { CRAFT, KIN } from './data/craft';
 import type { Character, Trend } from './data/types';
-import { briefExcerpt, countPhrase, hashString, pick } from './speech';
+import { briefExcerpt, countPhrase, hashString, isQuotable, pick } from './speech';
 
 export function craftOf(id: string) {
   return CRAFT[id];
@@ -73,7 +73,7 @@ export function weaveTale(
         `Meanwhile ${part.character.name}, who never reports in a borrowed voice, took up “${part.trend.name}.”`,
         `The page turned toward ${part.character.name}, and the name on it was “${part.trend.name}.”`,
       ],
-      salt + index * 3,
+      salt + index,
     );
     const sentence = part.line.replace(/\s+/g, ' ').trim();
     return `${bridge} ${sentence}`;
@@ -124,7 +124,7 @@ export function saltFor(characterId: string, trendName: string, stamp: string, s
 }
 
 export function excerptOf(trend: Trend): { text?: string; url?: string } {
-  const sample = trend.samples?.find((item) => item.text && item.url);
+  const sample = trend.samples?.find((item) => item.text && item.url && isQuotable(item.text));
   if (!sample) return {};
   const text = briefExcerpt(sample.text);
   if (text.length < 8) return {};
