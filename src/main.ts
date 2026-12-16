@@ -10,10 +10,21 @@ import { MusicBox } from './audio';
 import { assertCast, CHARACTER_BY_ID, CHARACTERS } from './data/cast';
 import { REGION_BY_ID, REGIONS } from './data/regions';
 import type { Character, TaleFile, Trend } from './data/types';
+import {
+  askPrompts,
+  dispatchLink,
+  gossipLine,
+  isKept,
+  narrate,
+  neighbors,
+  replyLine,
+  toggleKept,
+  weaveTale,
+} from './lore';
 import { project, StoryMap } from './map';
-import { briefExcerpt, composeDispatch, formatCount, hashString, quietLine } from './speech';
+import { briefExcerpt, composeDispatch, formatCount, hashString, isQuotable, quietLine } from './speech';
 import { SPRITES } from './sprites';
-import { ageLabel, freshness, loadTales, regionVolume, trendBucket } from './trends';
+import { ageLabel, freshness, loadTales, regionVolume, trendBucket, uniqueTrends } from './trends';
 
 declare global {
   interface Window {
@@ -60,6 +71,8 @@ const about = must(document.querySelector<HTMLElement>('#about'), 'about');
 const filterRegion = must(document.querySelector<HTMLSelectElement>('#filter-region'), 'region filter');
 const filterCharacter = must(document.querySelector<HTMLSelectElement>('#filter-character'), 'character filter');
 const filterSearch = must(document.querySelector<HTMLInputElement>('#filter-search'), 'search');
+const filterKept = must(document.querySelector<HTMLInputElement>('#filter-kept'), 'kept filter');
+const story = must(document.querySelector<HTMLElement>('#story'), 'story');
 const loader = must(document.querySelector<HTMLElement>('#loader'), 'loader');
 
 const atlas = new StoryMap(canvas);
@@ -96,7 +109,7 @@ function regionName(character: Character): string {
 function trendsFor(character: Character): Trend[] {
   if (!tales) return [];
   const bucket = trendBucket(tales, signalOf(character));
-  return Array.isArray(bucket?.trends) ? bucket.trends : [];
+  return uniqueTrends(bucket?.trends);
 }
 
 function volumeOf(character: Character): number {
@@ -137,7 +150,7 @@ function chooseSpeakers(): Character[] {
 function lineFor(character: Character, trend: Trend, slot: number): { text: string; excerpt?: string; excerptUrl?: string } {
   const stamp = tales?.generated_at ?? 'seed';
   const salt = hashString(`${character.id}|${trend.name}|${stamp}|${slot}`);
-  const sample = trend.samples?.find((item) => item.text && item.url);
+  const sample = trend.samples?.find((item) => item.text && item.url && isQuotable(item.text));
   const excerpt = sample ? briefExcerpt(sample.text) : '';
   const quoted = excerpt.length >= 8 ? excerpt : undefined;
   return {
@@ -211,6 +224,7 @@ function buildFigures(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'sprite-btn';
+    button.classList.toggle('is-kept', isKept(character.id));
     button.dataset.id = character.id;
     button.setAttribute('aria-label', `${character.name}, ${regionName(character)}`);
     button.innerHTML = SPRITES[character.id] ?? '';
@@ -232,6 +246,23 @@ function buildFigures(): void {
   }
 }
 
+function typeLine(scroll: HTMLElement, text: HTMLElement, item: Dispatch): void {
+  scroll.classList.add('is-typing');
+  const full = item.text;
+  let index = 0;
+  const step = (): void => {
+    if (!scroll.isConnected) return;
+    index = Math.min(full.length, index + 3);
+    text.textContent = full.slice(0, index);
+    if (index < full.length) window.setTimeout(step, 18);
+    else {
+      scroll.classList.remove('is-typing');
+      fillQuoted(text, item.text, item.excerpt, item.excerptUrl);
+    }
+  };
+  step();
+}
+
 function paintBubbles(items: Dispatch[]): void {
   const speaking = new Set(items.map((item) => item.characterId));
   for (const character of CHARACTERS) {
@@ -241,14 +272,16 @@ function paintBubbles(items: Dispatch[]): void {
     if (!item || !speaking.has(character.id)) {
       node.hidden = true;
       node.replaceChildren();
+      delete node.dataset.line;
       continue;
     }
     node.hidden = false;
+    if (node.dataset.line === item.text) continue;
+    node.dataset.line = item.text;
     const who = document.createElement('p');
     who.className = 'who';
     who.textContent = `${character.voice.glyph} ${character.name}`;
     const text = document.createElement('p');
-    fillQuoted(text, item.text, item.excerpt, item.excerptUrl);
     const meta = document.createElement('p');
     meta.className = 'meta';
     const link = document.createElement('a');
@@ -257,11 +290,21 @@ function paintBubbles(items: Dispatch[]): void {
     link.rel = 'noreferrer';
     link.textContent = item.trendName;
     meta.append(link, document.createTextNode(` · ${countLabel(item.count)}`));
-    node.replaceChildren(who, text, meta);
     const scroll = document.createElement('div');
     scroll.className = 'scroll';
     scroll.append(who, text, meta);
+    const kin = neighbors(character);
+    if (kin.length && hashString(item.key) % 4 === 0) {
+      const other = kin[hashString(item.key + 'kin') % kin.length];
+      const aside = document.createElement('p');
+      aside.className = 'narrator';
+      aside.textContent = gossipLine(character, other, { name: item.trendName, tweet_count: item.count, url: item.url }, hashString(item.key));
+      scroll.append(aside);
+    }
     node.replaceChildren(scroll);
+    const reduce = motionReduced();
+    if (reduce) fillQuoted(text, item.text, item.excerpt, item.excerptUrl);
+    else typeLine(scroll, text, item);
   }
 }
 
@@ -352,6 +395,7 @@ function renderFeed(): void {
     if (!character) return false;
     if (region && character.regionId !== region) return false;
     if (who && character.id !== who) return false;
+    if (filterKept.checked && !isKept(character.id)) return false;
     if (!query) return true;
     const blob = `${character.name} ${regionName(character)} ${entry.text} ${entry.trendName}`.toLowerCase();
     return blob.includes(query);
@@ -370,6 +414,9 @@ function renderFeed(): void {
     block.className = 'dispatch';
     const title = document.createElement('b');
     title.textContent = `${character.voice.glyph} ${character.name} · ${regionName(character)}`;
+    const note = document.createElement('p');
+    note.className = 'narrator';
+    note.textContent = narrate(character, entry.trendName, hashString(entry.key));
     const text = document.createElement('p');
     fillQuoted(text, entry.text, entry.excerpt, entry.excerptUrl);
     const meta = document.createElement('p');
@@ -380,7 +427,7 @@ function renderFeed(): void {
     link.rel = 'noreferrer';
     link.textContent = entry.trendName;
     meta.append(link, document.createTextNode(` · ${countLabel(entry.count)}`));
-    block.append(title, text, meta);
+    block.append(title, note, text, meta);
     chronicleList.append(block);
   }
   window.requestAnimationFrame(() => refreshScrollFade(chronicle));
@@ -392,11 +439,13 @@ function renderCast(): void {
   castList.replaceChildren();
   for (const character of CHARACTERS) {
     if (region && character.regionId !== region) continue;
+    if (filterKept.checked && !isKept(character.id)) continue;
     const blob = `${character.name} ${character.culture} ${regionName(character)}`.toLowerCase();
     if (query && !blob.includes(query) && filterCharacter.value !== character.id) continue;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'row';
+    button.classList.toggle('is-kept', isKept(character.id));
     button.dataset.cast = character.id;
     button.innerHTML = `${SPRITES[character.id]}<b></b><span></span>`;
     const title = button.querySelector('b');
@@ -478,7 +527,10 @@ function openCard(id: string): void {
   const care = must(document.querySelector<HTMLElement>('#card-care'), 'care');
   const portrait = must(document.querySelector<HTMLElement>('#card-portrait'), 'portrait');
   const dispatch = must(document.querySelector<HTMLElement>('#card-dispatch'), 'dispatch');
-  culture.textContent = `${character.culture} · ${regionName(character)}`;
+  const place = regionName(character);
+  culture.textContent = character.culture.toLowerCase().includes(place.toLowerCase())
+    ? character.culture
+    : `${character.culture} · ${place}`;
   name.textContent = character.name;
   talesEl.textContent = character.tales;
   const letter = character.summary.slice(0, 1);
@@ -494,6 +546,28 @@ function openCard(id: string): void {
   portrait.innerHTML = SPRITES[character.id] ?? '';
   dispatch.replaceChildren();
   const trends = trendsFor(character);
+  const talk = must(document.querySelector<HTMLElement>('#card-talk'), 'talk');
+  const reply = must(document.querySelector<HTMLElement>('#card-reply'), 'reply');
+  talk.replaceChildren();
+  reply.textContent = '';
+  card.dataset.trend = trends[0]?.name ?? '';
+  const keep = document.querySelector<HTMLButtonElement>('#card-keep');
+  if (keep) {
+    const kept = isKept(id);
+    keep.textContent = kept ? 'Kept' : 'Keep this tale';
+    keep.setAttribute('aria-pressed', String(kept));
+  }
+  if (trends[0]) {
+    askPrompts(character).forEach((ask, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = ask.prompt;
+      button.addEventListener('click', () => {
+        reply.textContent = replyLine(character, trends[0], index);
+      });
+      talk.append(button);
+    });
+  }
   if (!trends.length) {
     const p = document.createElement('p');
     p.textContent = quietLine(character, regionName(character), hashString(character.id));
@@ -530,6 +604,40 @@ function openCard(id: string): void {
 function closeCard(): void {
   card.hidden = true;
   delete card.dataset.character;
+}
+
+function refreshKeptMarks(): void {
+  for (const character of CHARACTERS) {
+    figures.querySelector<HTMLElement>(`.sprite-btn[data-id="${character.id}"]`)?.classList.toggle('is-kept', isKept(character.id));
+  }
+}
+
+function openStory(): void {
+  const body = must(document.querySelector<HTMLElement>('#story-body'), 'story body');
+  const parts = logbook.slice(0, 6).flatMap((entry) => {
+    const character = CHARACTER_BY_ID.get(entry.characterId);
+    if (!character) return [];
+    return [{ character, trend: { name: entry.trendName, tweet_count: entry.count, url: entry.url }, line: entry.text }];
+  });
+  const tale = weaveTale(parts, hashString(tales?.generated_at ?? 'seed'));
+  body.replaceChildren();
+  for (const paragraph of tale) {
+    const p = document.createElement('p');
+    p.textContent = paragraph;
+    body.append(p);
+  }
+  story.dataset.returnCard = card.hidden ? '' : '1';
+  card.hidden = true;
+  story.hidden = false;
+  body.scrollTop = 0;
+  body.focus();
+  window.requestAnimationFrame(() => refreshScrollFade(story));
+}
+
+function closeStory(): void {
+  story.hidden = true;
+  if (story.dataset.returnCard === '1') card.hidden = false;
+  story.dataset.returnCard = '';
 }
 
 function openAbout(): void {
@@ -723,6 +831,7 @@ function scrollPanelByKey(scroller: HTMLElement, key: string): boolean {
 bindPanelScroll(card);
 bindPanelScroll(chronicle);
 bindPanelScroll(about);
+bindPanelScroll(story);
 
 canvas.addEventListener('wheel', (event) => {
   if (event.target !== canvas) return;
@@ -747,6 +856,37 @@ document.querySelector('#tab-chronicle')?.addEventListener('click', () => showTa
 document.querySelector('#tab-cast')?.addEventListener('click', () => showTab('cast'));
 document.querySelector('#chronicle-close')?.addEventListener('click', closeChronicle);
 document.querySelector('#card-close')?.addEventListener('click', closeCard);
+document.querySelector('#card-keep')?.addEventListener('click', () => {
+  const id = card.dataset.character;
+  if (!id) return;
+  const kept = toggleKept(id);
+  const keep = document.querySelector<HTMLButtonElement>('#card-keep');
+  if (keep) {
+    keep.textContent = kept ? 'Kept' : 'Keep this tale';
+    keep.setAttribute('aria-pressed', String(kept));
+  }
+  refreshKeptMarks();
+  renderCast();
+});
+document.querySelector('#card-share')?.addEventListener('click', async (event) => {
+  const id = card.dataset.character;
+  if (!id) return;
+  const link = dispatchLink(id, card.dataset.trend || 'quiet');
+  const hash = new URL(link).hash;
+  history.replaceState(null, '', hash);
+  const button = event.currentTarget as HTMLButtonElement;
+  try {
+    await navigator.clipboard.writeText(link);
+    button.textContent = 'Copied';
+  } catch {
+    button.textContent = 'Link ready';
+  }
+  window.setTimeout(() => {
+    button.textContent = 'Share';
+  }, 1600);
+});
+document.querySelector('#card-story')?.addEventListener('click', openStory);
+document.querySelector('#story-close')?.addEventListener('click', closeStory);
 document.querySelector('#card-focus')?.addEventListener('click', () => {
   const id = card.dataset.character;
   if (!id) return;
@@ -785,6 +925,10 @@ filterSearch.addEventListener('input', () => {
   renderFeed();
   renderCast();
 });
+filterKept.addEventListener('change', () => {
+  renderFeed();
+  renderCast();
+});
 
 window.addEventListener('keydown', (event) => {
   const target = event.target;
@@ -807,10 +951,16 @@ window.addEventListener('keydown', (event) => {
   else if (event.key === '-' || event.key === '_') atlas.zoomAt(atlas.viewW / 2, atlas.viewH / 2, 1 / 1.2);
   else if (event.key === '0') atlas.fit();
   else if (event.key === 'Escape') {
-    closeCard();
-    closeChronicle();
-    closeAbout();
-    focusOn = false;
+    if (!story.hidden) closeStory();
+    else {
+      closeCard();
+      closeChronicle();
+      closeAbout();
+      focusOn = false;
+    }
+  } else if (event.key === 'k' || event.key === 'K') {
+    const id = card.dataset.character;
+    if (id && !card.hidden) document.querySelector<HTMLButtonElement>('#card-keep')?.click();
   } else if (event.key === 'c' || event.key === 'C') {
     if (!chronicle.hidden && panelTab === 'chronicle') closeChronicle();
     else openChronicle('chronicle');
@@ -874,6 +1024,11 @@ function applyHash(): void {
   else if (hash === 'cast') openChronicle('cast');
   else if (hash === 'about') openAbout();
   else if (hash.startsWith('tale/')) openCard(decodeURIComponent(hash.slice(5)));
+  else if (hash.startsWith('dispatch/')) {
+    const parts = hash.split('/');
+    const id = decodeURIComponent(parts[1] ?? '');
+    if (id) openCard(id);
+  }
   else if (hash.startsWith('place/')) {
     const region = REGION_BY_ID.get(decodeURIComponent(hash.slice(6)));
     const character = CHARACTERS.find((item) => item.regionId === region?.id);

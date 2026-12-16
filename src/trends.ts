@@ -1,4 +1,18 @@
-import type { TaleFile } from './data/types';
+import type { TaleFile, Trend } from './data/types';
+
+/** X sometimes returns the same trend name twice. Keep the first. */
+export function uniqueTrends(trends: Trend[] | undefined): Trend[] {
+  if (!Array.isArray(trends)) return [];
+  const seen = new Set<string>();
+  const unique: Trend[] = [];
+  for (const trend of trends) {
+    const key = trend.name.trim().toLocaleLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    unique.push(trend);
+  }
+  return unique;
+}
 
 export function freshness(data: TaleFile, now = Date.now()): { mode: 'LIVE' | 'SNAPSHOT'; ageMs: number } {
   const ageMs = now - Date.parse(data.generated_at);
@@ -24,10 +38,10 @@ export function trendBucket(data: TaleFile, signal: string) {
 }
 
 export function regionVolume(data: TaleFile, signal: string): number {
-  const bucket = trendBucket(data, signal);
-  if (!bucket || !Array.isArray(bucket.trends)) return 0;
-  const sum = bucket.trends.reduce((acc, trend) => acc + (typeof trend.tweet_count === 'number' ? trend.tweet_count : 0), 0);
-  return sum + bucket.trends.length * 80;
+  const trends = uniqueTrends(trendBucket(data, signal)?.trends);
+  if (!trends.length) return 0;
+  const sum = trends.reduce((acc, trend) => acc + (typeof trend.tweet_count === 'number' ? trend.tweet_count : 0), 0);
+  return sum + trends.length * 80;
 }
 
 export async function loadTales(): Promise<TaleFile> {

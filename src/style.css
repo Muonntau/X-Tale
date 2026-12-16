@@ -335,7 +335,34 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   color: #4a1c14;
 }
 .card h3, .about-body h3 { font-family: "Cinzel Decorative", serif; font-size: 1rem; font-weight: 400; margin: 0.6rem 0 0.3rem; }
-.card-actions { margin: 0.4rem 0 0; }
+.card-actions { margin: 0.6rem 0 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.talk { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0; }
+.talk button, .card-actions button {
+  background: rgba(255, 250, 240, 0.7);
+  border: 1px solid rgba(90, 60, 20, 0.35);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+.talk button { font-style: italic; }
+.reply {
+  margin: 0.2rem 0 0.4rem;
+  padding: 0.45rem 0.6rem;
+  border-left: 3px solid var(--vermilion);
+  background: rgba(255, 250, 240, 0.55);
+  min-height: 0;
+}
+.reply:empty { display: none; }
+.check { display: flex; align-items: center; gap: 0.35rem; font-size: 0.95rem; }
+.sprite-btn.is-kept { filter: drop-shadow(0 0 4px #c4a574); }
+.cast button.row.is-kept { outline: 1px solid var(--gold); }
+.narrator { margin: 0; font-style: italic; color: var(--ink-soft); }
+.bubble .scroll.is-typing p:nth-child(2)::after {
+  content: "▍";
+  color: var(--vermilion);
+  animation: caret 0.8s steps(1) infinite;
+}
+@keyframes caret { 50% { opacity: 0; } }
+#story { left: 50%; transform: translateX(-50%); width: min(40rem, calc(100vw - 1.5rem)); }
 .keys { margin: 0.2rem 0 0.6rem; padding-left: 1.1rem; }
 .keys li { margin: 0.15rem 0; }
 kbd {

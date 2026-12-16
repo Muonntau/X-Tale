@@ -34,9 +34,12 @@ Land is Natural Earth, via the `world-atlas` TopoJSON, drawn as watercolor washe
 | Music box | Music, or `M` (silent until you ask) |
 | Reduce motion | Motion, or `N` |
 | About | About, or `A` |
+| Keep the open tale | `K` (saved in this browser) |
 | Close panels | Esc |
 
-Deep links: `#chronicle`, `#cast`, `#about`, `#tale/puss-in-boots`, `#place/japan`.
+Ask a character a question on their card and they answer in their own tale. Neighboring correspondents sometimes gossip in the same scroll. Spin a tale binds the day’s real trend names into one short story. Share copies a link to that dispatch.
+
+Deep links: `#chronicle`, `#cast`, `#about`, `#tale/puss-in-boots`, `#place/japan`, `#dispatch/puss-in-boots/a%20trend`.
 
 The characters are hand-drawn SVG. Each one blinks, bobs, and has a swaying cape, tail, hair, or prop. Sacred and restricted tellings are not used. Where a figure belongs to many peoples, the card says so.
 
